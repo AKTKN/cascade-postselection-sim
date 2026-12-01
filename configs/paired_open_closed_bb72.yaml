@@ -1,0 +1,16 @@
+name: paired-bb72-c14p
+profile: codecoder_bb72_depspam_fm
+circuit:
+  provider: cascade_bb72
+  code: bb72
+  basis: X
+  distance: 6
+  rounds: 6
+  noise: depspam_fm
+  p: 0.0055
+  resource: ../resources/bb72_relay_p003.stim
+observation: {views: [closed_reproduction, open_visible_transfer], policy: absent}
+decoder: {checkpoint: ../resources/checkpoints/cascade_bb72/C14p.pt, device: cpu, soft_outputs: [abs_logit, min_abs_logit]}
+execution: {shots: 64, seed: 931, chunk_size: 32, workers: 2, batch_size: 4, max_inflight: 2}
+output: {directory: ../runs/paired_open_closed_bb72, shard_chunks: 2}
+analysis: {acceptance: [1.0, 0.995, 0.99, 0.97, 0.95, 0.9, 0.75, 0.5, 0.25, 0.1]}

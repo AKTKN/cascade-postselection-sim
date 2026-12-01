@@ -12,7 +12,7 @@ VIEWS = (CLOSED, OPEN)
 
 DEFAULTS = {
     "circuit": dict(provider="stim_rotated", code="surface", basis="X", distance=3, rounds=3,
-                    noise="stim_uniform", p=0.006, resource=None, visible_rounds=None),
+                    noise="stim_uniform", p=0.006, resource=None, visible_rounds=None, observables=None),
     "observation": dict(views=list(VIEWS), policy="absent", decision_measurements=None, visible_detectors=None),
     "decoder": dict(checkpoint=None, H=8, L=1, seed=7, device="cpu", backend="torch", precision="auto",
                     weights="ema", baselines=[], soft_outputs=["abs_logit", "min_abs_logit", "bit_error_probability"]),
@@ -72,6 +72,11 @@ def resolve_config(source, relative_to):
     code, noise = providers[c["provider"]]
     require(c["code"] == code and c["noise"] in noise, "code/noise must match the circuit provider")
     require(c["basis"] in ("X", "Z"), "basis must be X or Z")
+    native_observables = list(range(1 if c["code"] == "surface" else 12))
+    if c["observables"] is not None:
+        require(isinstance(c["observables"], list) and all(_integer(i) for i in c["observables"]) and
+                c["observables"] == native_observables, "observables must use the native circuit order")
+    c["observables"] = native_observables
     if c["provider"] in ("cascade_surface", "cascade_bb72") or c["code"] == "bb72":
         require(c["basis"] == "X", "the released Cascade layout uses X memory")
     require(_integer(c["distance"], 2) and _integer(c["rounds"], 1), "invalid distance or syndrome rounds")
@@ -110,8 +115,8 @@ def resolve_config(source, relative_to):
         require(isinstance(vals, list) and all(_number(v) and lo < v <= hi for v in vals), f"invalid analysis.{key}")
     require(_number(a["confidence"]) and 0 < a["confidence"] < 1, "confidence must be strictly between zero and one")
     require(f["directory"] is not None, "output.directory is required")
-    require(c["provider"] != "stim_file" or c["resource"] is not None, "stim_file requires circuit.resource")
-    require(c["provider"] == "stim_file" or c["resource"] is None, "circuit.resource is for stim_file")
+    require((c["provider"] in ("stim_file", "cascade_bb72")) == (c["resource"] is not None),
+            "circuit.resource is required for stim_file and cascade_bb72 only")
     for section, key in ((c, "resource"), (d, "checkpoint"), (f, "directory")):
         if section[key] is not None:
             require(isinstance(section[key], str) and section[key], f"{key} must be a path")

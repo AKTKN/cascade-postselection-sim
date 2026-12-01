@@ -1,0 +1,6 @@
+name: surface-smoke
+profile: stim_rotated_x_native
+circuit: {provider: stim_rotated, code: surface, basis: X, distance: 3, rounds: 3, noise: stim_uniform, p: 0.02}
+decoder: {H: 8, L: 1, device: cpu, baselines: [mwpm_gap]}
+execution: {shots: 64, seed: 931, chunk_size: 16, workers: 2, batch_size: 8, max_inflight: 2}
+output: {directory: ../runs/smoke_surface, shard_chunks: 2}

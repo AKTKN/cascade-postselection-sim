@@ -16,4 +16,4 @@ dependencies:
       - pytest==8.4.2
       - setuptools==80.9.0
       - wheel==0.45.1
-# scripts/bootstrap.sh selects the PyTorch 2.8 CPU or CUDA wheel index.
+# scripts/bootstrap.sh selects the PyTorch 2.11 CPU or CUDA wheel index.

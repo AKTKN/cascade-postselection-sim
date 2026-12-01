@@ -1,0 +1,15 @@
+name: released-bb72-c14
+profile: codecoder_bb72_uniform
+circuit:
+  provider: cascade_bb72
+  code: bb72
+  basis: X
+  distance: 6
+  rounds: 6
+  noise: uniform
+  p: 0.0055
+  resource: ../resources/bb72_relay_p003.stim
+observation: {views: [closed_reproduction]}
+decoder: {checkpoint: ../resources/checkpoints/cascade_bb72/C14.pt, device: cpu, soft_outputs: [abs_logit, min_abs_logit]}
+execution: {shots: 32, seed: 931, chunk_size: 16, workers: 2, batch_size: 4, max_inflight: 2}
+output: {directory: ../runs/reproduce_bb72, shard_chunks: 2}

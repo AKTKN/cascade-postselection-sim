@@ -29,3 +29,17 @@ bash scripts/run_reproduction.sh configs/paired_open_closed_bb72.yaml
 - [Reproduction profiles and training](docs/reproduction.md)
 - [PBS/Torque and offline setup](docs/cluster.md)
 - [Validation status](STATUS.md)
+
+## Publication figures
+
+Standard analysis exports manuscript-sized PDF and 300 dpi PNG figures. Verify
+the headless TeX toolchain with `bash scripts/check_plotting.sh`. The renderer
+can be run later from saved reports, and numerical analysis supports `--no-plots`.
+
+```bash
+bash scripts/prepare_resources.sh
+bash scripts/smoke_plotting_50k.sh
+```
+
+See the [plotting guide](docs/plotting.md) for display settings, physical sweeps,
+metric definitions, and the 50,000-attempt CPU smoke workflow.

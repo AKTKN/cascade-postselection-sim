@@ -52,3 +52,8 @@ cutoff are retained, so realized acceptance can exceed the requested value. A ze
 point carries its binomial upper bound. The paper's per-logical-qubit/per-round conversion
 is available as a named comparison field. Analysis retains one scalar score and failure flag
 per shot per ranking and uses temporary sorting space.
+
+Publication rendering starts after numerical analysis. `plot_data` builds
+scientific labels, abort coordinates, and sweep comparisons from saved data.
+`plotting` invokes a separate headless rsmf/PGF process. Display YAML never enters
+simulation configuration or resume signatures.

@@ -11,6 +11,7 @@ dependencies:
       - scipy==1.16.3
       - pymatching==2.4.0
       - matplotlib==3.10.7
+      - rsmf==0.2.1
       - PyYAML==6.0.3
       - zstandard==0.25.0
       - pytest==8.4.2

@@ -1,0 +1,12 @@
+# Each path points to an existing run directory. Add other compatible physical points here.
+runs:
+  - ../runs/smoke_plotting_50k
+output: ../runs/smoke_plotting_50k
+# {} selects all attempts. Other examples select a stored cutoff on each run:
+# - {score: min_abs_logit, threshold: 3.0}
+# - {score: min_abs_logit, acceptance: 0.95}
+selections:
+  - {}
+style:
+  document_class: '\documentclass[twocolumn,10pt]{revtex4-2}'
+  dpi: 300

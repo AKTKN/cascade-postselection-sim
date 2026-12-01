@@ -53,3 +53,13 @@ For a separate host without the dependencies installed, transfer a prepared Cond
 environment or a platform-matched dependency wheelhouse. Unpack/copy resources before
 submission and keep the absolute paths from an interrupted run available when resuming.
 PBS jobs perform neither dependency installation nor downloads.
+
+## Plot on a machine with TeX
+
+Compute jobs run the simulation CLI and can produce numerical analysis with
+`bash scripts/analyze.sh RUN_DIRECTORY --no-plots`. Copy the committed run and
+its numerical summary to a plotting machine, then use
+`cascade-postselection plot RUN_DIRECTORY` and the physical-sweep wrapper.
+Check the plotting dependencies by rendering a figure with
+`bash scripts/check_plotting.sh`. See the [publication plotting guide](plotting.md)
+for the LaTeX engine, package, and rasterizer requirements.

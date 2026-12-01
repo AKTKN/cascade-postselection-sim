@@ -84,13 +84,12 @@ def test_unified_and_standalone_are_aligned_under_worker_counts(make_config, mon
         failures = expected[f"{view}.logical_predictions"] != sample_columns["labels"]
         np.testing.assert_array_equal(expected[f"{view}.observable_failures"], failures)
         np.testing.assert_array_equal(expected[f"{view}.block_failure"], failures.any(axis=1))
-    report = analyze(serial, thresholds=[0.0, 1e4])
+    report = analyze(serial, thresholds=[0.0, 1e4], make_plots=False)
     assert report["completed_shots"] == 23
     assert report["raw"][f"{CLOSED}.block_failure"]["errors"] == expected[f"{CLOSED}.block_failure"].sum()
     assert report["curves"][f"{OPEN}.min_abs_logit"]["by_threshold"][1]["shots"] == 0
     assert "closed_only_failure" in report["paired_closed_open"]
-    assert (serial / "postselection.png").stat().st_size > 0
-    assert (serial / "reliability.png").stat().st_size > 0
+    assert not list(serial.glob("*.pdf")) and not list(serial.glob("*.png"))
     assert json.loads((separate / "run.json").read_text())["timing"]["sampling_seconds"] == 0
 
 

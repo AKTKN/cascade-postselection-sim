@@ -1,0 +1,14 @@
+style:
+  document_class: '\documentclass[twocolumn,10pt]{revtex4-2}'
+  dpi: 300
+  width_ratio: 1.0
+  aspect_ratio: 0.70
+  figures:
+    postselection:
+      wide: false
+    reliability:
+      wide: true
+  labels:
+    # Strings are escaped. Use a latex mapping for deliberate TeX.
+    cascade: Cascade
+    min_abs_logit: {latex: '$\min_j|\ell_j|$'}

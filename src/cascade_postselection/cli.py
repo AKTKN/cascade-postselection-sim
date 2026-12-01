@@ -28,13 +28,36 @@ def main(argv=None):
     command.add_argument("--acceptance", type=float, nargs="+")
     command.add_argument("--threshold", type=float, nargs="+")
     command.add_argument("--no-plots", action="store_true")
+    command.add_argument("--plot-config", type=Path, help="display-only publication style YAML")
+    command = sub.add_parser("plot", help="regenerate publication figures from an existing analysis.json")
+    command.add_argument("directory", type=Path)
+    command.add_argument("--plot-config", type=Path)
+    command = sub.add_parser("plot-sweep", help="plot physical error rates from saved run summaries")
+    command.add_argument("sweep", type=Path)
+    command = sub.add_parser("check-plotting", help="verify headless TeX and PNG export on a synthetic figure")
+    command.add_argument("--output", type=Path, default=Path("runs/plotting_check"))
+    command.add_argument("--plot-config", type=Path)
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     try:
         if args.command == "analyze":
             from .analysis import analyze
-            analyze(args.directory, acceptance=args.acceptance, thresholds=args.threshold, make_plots=not args.no_plots)
+            analyze(args.directory, acceptance=args.acceptance, thresholds=args.threshold, make_plots=not args.no_plots,
+                    plot_config=args.plot_config)
             print(args.directory / "analysis.json")
+            return 0
+        if args.command in ("check-plotting", "plot", "plot-sweep"):
+            from .plot_config import load_style, load_sweep
+            from .plotting import check_plotting, render_run, render_sweep
+
+            if args.command == "plot-sweep":
+                artifacts = render_sweep(load_sweep(args.sweep))
+            elif args.command == "check-plotting":
+                artifacts = check_plotting(args.output, load_style(args.plot_config))
+            else:
+                artifacts = render_run(args.directory, style=load_style(args.plot_config))
+            for path in artifacts:
+                print(path)
             return 0
         config = load_config(args.config) if args.config else None
         if getattr(args, "output", None):

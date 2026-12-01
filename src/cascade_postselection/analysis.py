@@ -8,7 +8,7 @@ from scipy.stats import beta, binomtest, spearmanr
 
 from .config import CLOSED, OPEN, load_config, require
 from .execution import _paths, _read_state
-from .storage import atomic_writer, read_shard, write_json
+from .storage import read_shard, write_json
 
 
 def risk(errors, shots, confidence=0.95):
@@ -43,7 +43,7 @@ def postselection(scores, failures, acceptance, thresholds, confidence):
         lo = int(np.searchsorted(scores, threshold, side="left"))
         accepted = n - lo
         row = risk(errors[n] - errors[lo], accepted, confidence)
-        row.update(threshold=float(threshold), acceptance=accepted / n,
+        row.update(threshold=float(threshold), acceptance=accepted / n, abort_rate=1 - accepted / n,
                    relative_retry_cost=n / accepted if accepted else None)
         if requested is not None:
             row["requested_acceptance"] = requested
@@ -71,51 +71,7 @@ def _reliability_rows(raw, confidence):
     } for i, (n, errors, total) in enumerate(bins)] for bins in raw]
 
 
-def _figures(root, report):
-    import matplotlib
-    matplotlib.use("Agg")
-    import matplotlib.pyplot as plt
-
-    if report["curves"]:
-        fig, ax = plt.subplots(figsize=(8, 5))
-        for name, data in report["curves"].items():
-            points = sorted(data["by_acceptance"], key=lambda p: p["acceptance"])
-            if not points:
-                continue
-            y = [p["ler"] if p["errors"] else p["interval"][1] for p in points]
-            line, = ax.plot([p["acceptance"] for p in points], y, label=name)
-            zeros = [(p["acceptance"], value) for p, value in zip(points, y) if p["errors"] == 0]
-            if zeros:
-                ax.scatter(*zip(*zeros), marker="v", color=line.get_color())
-        ax.set(xlabel="Realized acceptance", ylabel="Accepted block LER", yscale="log",
-               title="Post-selection (triangles show upper bounds for zero errors)")
-        handles, _ = ax.get_legend_handles_labels()
-        if handles:
-            ax.legend(fontsize=7)
-        fig.tight_layout()
-        with atomic_writer(root / "postselection.png") as stream:
-            fig.savefig(stream, format="png", dpi=140)
-        plt.close(fig)
-    if report["bit_reliability"]:
-        fig, ax = plt.subplots(figsize=(7, 5))
-        ax.plot([0, 0.5], [0, 0.5], color="grey", linestyle="--")
-        for view, observables in report["bit_reliability"].items():
-            for i, bins in enumerate(observables):
-                populated = [x for x in bins if x["shots"]]
-                ax.plot([x["mean_model_implied_bit_error"] for x in populated],
-                        [x["ler"] for x in populated], "o-", markersize=3,
-                        alpha=0.65, label=view if i == 0 else None,
-                        color="tab:blue" if view == CLOSED else "tab:orange")
-        ax.legend(fontsize=8)
-        ax.set(xlabel="Mean model-implied bit error probability", ylabel="Observed bit error rate",
-               title="Reliability by observable")
-        fig.tight_layout()
-        with atomic_writer(root / "reliability.png") as stream:
-            fig.savefig(stream, format="png", dpi=140)
-        plt.close(fig)
-
-
-def analyze(directory, *, acceptance=None, thresholds=None, make_plots=True):
+def analyze(directory, *, acceptance=None, thresholds=None, make_plots=True, plot_config=None):
     """Read saved shards and produce risk, paired, score, and reliability summaries."""
     root = Path(directory)
     state = _read_state(root)
@@ -207,5 +163,8 @@ def analyze(directory, *, acceptance=None, thresholds=None, make_plots=True):
         )
     write_json(root / "analysis.json", report)
     if make_plots:
-        _figures(root, report)
+        from .plot_config import load_style
+        from .plotting import render_run
+
+        render_run(root, report=report, style=load_style(plot_config))
     return report

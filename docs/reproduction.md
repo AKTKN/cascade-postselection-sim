@@ -63,3 +63,12 @@ The single-GPU config preserves its four 832-shot microbatches per optimizer ste
 | [knill_bench](https://github.com/AKTKN/knill_bench/tree/auxiliary-system) | Workflow reference | YAML-driven runs, workers, and PBS shell pattern |
 
 No additional upstream dependency needed an internal change.
+
+## Publication plots from saved runs
+
+`configs/smoke_plotting_50k.yaml` uses the released C6p checkpoint with the native
+BB72 fitted noise profile, CPU Torch FP32, and the same closed and open shots.
+It is a 50,000-attempt integration check. Use `bash scripts/smoke_plotting_50k.sh`
+after preparing resources. The [plotting guide](plotting.md) covers physical
+sweep grouping and the distinction between per-round comparison and accepted
+block error metrics.

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cascade-postselection-sim"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Paired finite-window Cascade decoding experiments"
+dependencies = ["cascade-decoder>=0.1.0", "stim>=1.16,<2", "numpy>=1.26,<3", "scipy>=1.11,<2", "PyYAML>=6,<7", "zstandard>=0.22,<1", "pymatching>=2.3,<3", "matplotlib>=3.8,<4"]
+
+[project.scripts]
+cascade-postselection = "cascade_postselection.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

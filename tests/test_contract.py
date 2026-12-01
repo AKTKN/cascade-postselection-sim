@@ -63,6 +63,15 @@ def test_surface_legacy_excludes_ideal_syndrome_and_data_readout():
     assert all(12 * 168 <= max(mapped.detectors[i]) < 13 * 168 for i in hidden_syndrome)
     assert all(max(mapped.detectors[i]) >= 13 * 168 for i in terminal)
     assert all(r >= 13 * 168 for r in mapped.observables[0])
+    measured = 0
+    after_last_noisy_records = []
+    for inst in profile.circuit.flattened():
+        if measured >= profile.decision_measurements:
+            after_last_noisy_records.append(inst)
+        measured += inst.num_measurements
+    trailing_idle, *ideal_diagnostics = after_last_noisy_records
+    assert trailing_idle.name == "DEPOLARIZE1" and trailing_idle.num_measurements == 0
+    assert not any(i.gate_args_copy() and stim.gate_data(i.name).is_noisy_gate for i in ideal_diagnostics)
     config["observation"]["decision_measurements"] = 13 * 168
     with pytest.raises(ValueError, match="terminal diagnostic"):
         build_circuit(config)

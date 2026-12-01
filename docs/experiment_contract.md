@@ -26,7 +26,9 @@ providers. The examples in [configs](../configs) give working values.
 - `closed_reproduction` evaluates all native detections, including the terminal boundary.
 - `open_visible_transfer` projects to the selected visible detectors. It requires every raw
   measurement in a detector parity to be available at the cutoff. Legacy CS13 therefore hides
-  its entire ideal syndrome round as well as data-readout detectors. A caller can select fewer
+  its entire ideal syndrome round as well as data-readout detectors. The CS13 decision
+  follows the native data-idle noise at the end of round 12. That idle adds no records.
+  A caller can select fewer
   causally available detector IDs or an earlier cutoff.
 - Both views predict the same offline observable labels from one set of Stim samples. The target
   includes the native terminal convention listed in the circuit metadata. There is no additional

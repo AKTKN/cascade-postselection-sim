@@ -1,0 +1,11 @@
+circuit:
+  recipe: surface/rotated/stim-uniform
+  parameters: {distance: 3, rounds: 2, memory_basis: Z, p: 0.005}
+  terminal: ideal_terminal_z_diagnostic_v1
+  offline: true
+prepared: ../runs/open_window_example/point
+dataset: ../runs/open_window_example/dataset
+output: ../runs/open_window_example/scores
+decoder: surface_mwpm
+scorers: [virtual_gap, closed_gap]
+execution: {shots: 2048, chunk_size: 128, seed: 634192}

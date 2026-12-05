@@ -8,5 +8,6 @@ Sample each physical shot once. Derive visibility from measurement dependencies.
 columns to open inference and keep native observable labels exclusively on the evaluation side. Retain
 zero-detector logical mechanisms in projected matching models. Keep completed shards paired and deterministic.
 
-Scope covers finite memory windows, frozen-weight transfer, and released Cascade reproduction. Streaming,
-cultivation, open-window training, and production sweeps are outside this implementation.
+Scope covers finite memory windows, frozen-weight transfer, and released Cascade reproduction. Open-window failure prediction, training and local replay follow the
+[research handoff](docs/research/open_window_reproduction/00_START_HERE.md).
+Streaming, cultivation and production sweeps remain outside this implementation.

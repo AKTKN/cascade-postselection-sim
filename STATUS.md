@@ -69,3 +69,11 @@ The ignored `runs/smoke_plotting_50k/` directory contains `postselection`,
 their rsmf sizes of 3.42 inches for the LER figures and 7.08 inches for the
 reliability grid. See the [plotting guide](docs/plotting.md) for exact metrics,
 TeX setup, display configuration, and manuscript inclusion.
+
+## Local open-window integration
+
+The open-window integration adds the fixed closed-decoder failure
+target, catalog lock replay, shared physical datasets, generic forced gaps,
+legacy checkpoint inference, and weighted case-control training.
+See [implementation and evidence](IMPLEMENTATION_REPORT.md) for the archived
+d=11 comparison and the bounded local surface, color and BB72 results.

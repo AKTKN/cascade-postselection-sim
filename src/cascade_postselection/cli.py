@@ -20,6 +20,15 @@ def main(argv=None):
         command.add_argument("--output", type=Path, help="override output directory relative to the calling directory")
         if action == "decode":
             command.add_argument("--samples", required=True, type=Path)
+    for action in ("prepare-window", "run-window", "train-window"):
+        command = sub.add_parser(action)
+        command.add_argument("config", type=Path)
+    for action in ("freeze-window", "evaluate-window"):
+        command = sub.add_parser(action)
+        command.add_argument("directory", type=Path)
+        command.add_argument("--policy", type=Path, required=True)
+        if action == "evaluate-window":
+            command.add_argument("--output", type=Path, required=True)
     command = sub.add_parser("resume")
     command.add_argument("directory", type=Path)
     command.add_argument("--config", type=Path, help="compatible config override, e.g. worker count")
@@ -40,6 +49,18 @@ def main(argv=None):
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     try:
+        if args.command in ("prepare-window", "run-window"):
+            from .open_window import dispatch
+            print(dispatch(args))
+            return 0
+        if args.command in ("freeze-window", "evaluate-window"):
+            from .window_analysis import dispatch
+            print(dispatch(args))
+            return 0
+        if args.command == "train-window":
+            from .window_training import train
+            print(train(args.config))
+            return 0
         if args.command == "analyze":
             from .analysis import analyze
             analyze(args.directory, acceptance=args.acceptance, thresholds=args.threshold, make_plots=not args.no_plots,

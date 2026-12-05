@@ -50,7 +50,7 @@ def write_shard(path, columns, metadata, level):
         if values.dtype == bool:
             packed[name] = list(values.shape[1:])
             arrays[name] = np.packbits(values.reshape(len(values), -1), axis=1, bitorder="little")
-        elif values.dtype in (np.dtype("float32"), np.dtype("float64")):
+        elif values.dtype.kind in "iu" or values.dtype in (np.dtype("float32"), np.dtype("float64")):
             arrays[name] = values
         else:
             raise ValueError(f"unsupported storage dtype for {name}: {values.dtype}")

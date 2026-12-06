@@ -106,6 +106,19 @@ def receipts():
         WORK / "window_strip_paired.json",
         DOC / "corrected" / "window_strip_paired.json",
     )
+    from targeted_bound import OUTER_SEEDS, OUTER, INNER, REPEATS
+
+    outer_rows = []
+    for seed in OUTER_SEEDS:
+        with np.load(WORK / f"mixbound_n{OUTER}_k{INNER}_s{seed}.npz") as values:
+            draws = values["draws"]
+            if draws.shape != (REPEATS, OUTER):
+                raise ValueError("incomplete outer trajectories")
+            outer_rows.extend(
+                dict(seed=seed, index=i, mean_weighted_failure=r)
+                for i, r in enumerate(draws.mean(0))
+            )
+    write_csv(DOC / "targeted_outer.csv", outer_rows)
     corrected = []
     for d, length in POINTS:
         name = (

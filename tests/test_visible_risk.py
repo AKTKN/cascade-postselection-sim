@@ -167,3 +167,38 @@ def test_orbit_weights_and_preserved_visible_syndrome(monkeypatch):
                 ids, weights=weights * physical[i] * mass / draws, minlength=64
             )
     np.testing.assert_allclose(obtained, expected, atol=0.0023, rtol=0.05)
+
+
+def test_published_original_risk_bounds():
+    import csv
+    import json
+    from scipy.optimize import brentq
+    from scipy.special import rel_entr
+    from scipy.stats import beta
+
+    doc = Path(__file__).resolve().parents[1] / "docs/research/rare_learning"
+    record = json.loads((doc / "targeted_bound.json").read_text())
+    with (doc / "targeted_outer.csv").open() as table:
+        values = np.array(
+            [float(r["mean_weighted_failure"]) for r in csv.DictReader(table)]
+        )
+    n = len(values)
+    assert n == 1024 and np.all(values >= 0)
+    t, alpha = record["clip"], record["alpha"]
+    mean = np.minimum(values / t, 1).mean()
+
+    def divergence(candidate):
+        return sum(rel_entr([mean, 1 - mean], [candidate, 1 - candidate]))
+
+    mu = brentq(lambda m: n * divergence(m) - np.log(1 / 0.025), 1e-15, mean)
+    lower = (mu - (1 - alpha)) * t / alpha
+    closed = record["closed"]
+    k, total = closed["accepted_failures"], closed["shots"]
+    upper = beta.ppf(1 - 0.0125, k + 1, total - k) / alpha
+    np.testing.assert_allclose(
+        [lower, upper],
+        [record["visible_lower"], closed["upper"]],
+        atol=1e-14,
+        rtol=1e-7,
+    )
+    assert closed["coverage_lower"] >= alpha and lower > 1.1 * upper

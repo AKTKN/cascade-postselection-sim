@@ -1,0 +1,109 @@
+{
+  "distance": 11,
+  "rounds": 4,
+  "methods": [
+    {
+      "mode": "uniform",
+      "training_seed": 920311,
+      "n": 180000,
+      "failures": 146,
+      "effective_failures": 146.0,
+      "weighted_rate": 0.0008111111111111111,
+      "elapsed_s": 28.679478138001286,
+      "estimated_mean_importance_weight": 0.9913111111111111,
+      "rss_kib": 343528,
+      "circuit_sha256": "f39df578c46dd2433849e5a320ee89546362e4c44ca878afce8d89877e2cc0d1",
+      "nAURC": 0.07339395164445746,
+      "risk80": 4.375000000001426e-05,
+      "failures80": 70.0
+    },
+    {
+      "mode": "uniform",
+      "training_seed": 920411,
+      "n": 180000,
+      "failures": 145,
+      "effective_failures": 145.0,
+      "weighted_rate": 0.0008055555555555556,
+      "elapsed_s": 26.47188067699608,
+      "estimated_mean_importance_weight": 0.9829722222222222,
+      "rss_kib": 358204,
+      "circuit_sha256": "f39df578c46dd2433849e5a320ee89546362e4c44ca878afce8d89877e2cc0d1",
+      "nAURC": 0.07789178520356943,
+      "risk80": 4.625000000001507e-05,
+      "failures80": 74.0
+    },
+    {
+      "mode": "uniform",
+      "training_seed": 920511,
+      "n": 180000,
+      "failures": 166,
+      "effective_failures": 166.0,
+      "weighted_rate": 0.0009222222222222222,
+      "elapsed_s": 20.46805203499389,
+      "estimated_mean_importance_weight": 0.9954222222222222,
+      "rss_kib": 358792,
+      "circuit_sha256": "f39df578c46dd2433849e5a320ee89546362e4c44ca878afce8d89877e2cc0d1",
+      "nAURC": 0.07631416993590165,
+      "risk80": 4.375000000001426e-05,
+      "failures80": 70.0
+    },
+    {
+      "mode": "strips",
+      "training_seed": 920342,
+      "n": 180000,
+      "failures": 5062,
+      "effective_failures": 189.14535252708694,
+      "weighted_rate": 0.0007341539096241454,
+      "elapsed_s": 62.23549168200407,
+      "estimated_mean_importance_weight": 1.0250081683101402,
+      "rss_kib": 358204,
+      "circuit_sha256": "f39df578c46dd2433849e5a320ee89546362e4c44ca878afce8d89877e2cc0d1",
+      "nAURC": 0.06786410316087156,
+      "risk80": 3.937500000001283e-05,
+      "failures80": 63.0
+    },
+    {
+      "mode": "strips",
+      "training_seed": 920442,
+      "n": 180000,
+      "failures": 5209,
+      "effective_failures": 187.36703915314538,
+      "weighted_rate": 0.0007937168147595824,
+      "elapsed_s": 54.28056331499829,
+      "estimated_mean_importance_weight": 1.017178449104611,
+      "rss_kib": 358792,
+      "circuit_sha256": "f39df578c46dd2433849e5a320ee89546362e4c44ca878afce8d89877e2cc0d1",
+      "nAURC": 0.07210333454801016,
+      "risk80": 4.125000000001344e-05,
+      "failures80": 66.0
+    },
+    {
+      "mode": "strips",
+      "training_seed": 920542,
+      "n": 180000,
+      "failures": 5212,
+      "effective_failures": 273.3551855914913,
+      "weighted_rate": 0.0007310735857211202,
+      "elapsed_s": 57.30462106599589,
+      "estimated_mean_importance_weight": 1.0064730456778208,
+      "rss_kib": 358792,
+      "circuit_sha256": "f39df578c46dd2433849e5a320ee89546362e4c44ca878afce8d89877e2cc0d1",
+      "nAURC": 0.07031421506042639,
+      "risk80": 4.125000000001344e-05,
+      "failures80": 66.0
+    }
+  ],
+  "evaluation_shots": 2000000,
+  "evaluation_failures": 1590,
+  "evaluation_seed": 918212,
+  "bootstrap_test_only_95": [
+    [
+      -0.00958855090824416,
+      -9.075592898322039e-06
+    ],
+    [
+      -0.0022226698874036185,
+      8.407232704403915e-07
+    ]
+  ]
+}

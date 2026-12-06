@@ -22,7 +22,7 @@ STYLES = {
 METHODS = dict(visible=list(STYLES), closed=['wall_multi','virtual','closed_abs'])
 
 
-def summarize(d,L,registered_z=False):
+def summarize(d,L,registered_z=False,*,extra=None,methods=METHODS):
     root = DEST/'registered_z' if registered_z else DEST
     path = root/f'd{d}_L{L}'
     audit = json.loads((path/'audit.json').read_text())
@@ -31,13 +31,15 @@ def summarize(d,L,registered_z=False):
         w = f['weight']
     with np.load(path/'scores.npz') as f:
         ranks = {k:Policy(f[k]) for k in STYLES}
+    if extra:
+        ranks.update({name:Policy(values) for name,values in extra.items()})
     lookup = 2*y['visible']+y['closed']
     groups = [np.flatnonzero(lookup==j) for j in range(4)]
     counts = np.array(audit['counts'])
     n = int(counts.sum())
     assert np.isclose(w.sum(),n)
     rng = np.random.default_rng([912031,d,L])
-    comparison = {'visible':['wall_multi','virtual','closed_abs']} if registered_z else METHODS
+    comparison = {'visible':['wall_multi','virtual','closed_abs']} if registered_z else methods
     estimates = {(t,m):[] for t in comparison for m in comparison[t]}
     for _ in range(500):
         physical = rng.multinomial(n,counts/n)
@@ -65,7 +67,7 @@ def summarize(d,L,registered_z=False):
     return rows
 
 
-def render(path,d):
+def render(path,d,*,styles=STYLES,methods=METHODS):
     from matplotlib import pyplot as plt
     from matplotlib.lines import Line2D
     from matplotlib.ticker import FixedLocator,LogFormatterMathtext,NullLocator
@@ -82,10 +84,10 @@ def render(path,d):
     fig.text(.988,.971,r'$Z$ memory\quad $p=0.005$\quad 200,000 shots per panel',
              ha='right',va='top',fontsize=8.2)
     handles = [Line2D([],[],label=name,color=color,ls=ls,marker=mk,mfc='white',ms=3.2,lw=1.1)
-               for name,color,ls,mk in STYLES.values()]
+               for name,color,ls,mk in styles.values()]
     fig.legend(handles=handles,loc='upper left',bbox_to_anchor=(.09,.928),ncol=3,frameon=False,
                fontsize=7.3,columnspacing=1.3,handletextpad=.4,borderaxespad=0)
-    for j,t in enumerate(METHODS):
+    for j,t in enumerate(methods):
         for i,L in enumerate(sorted(set(int(r['L']) for r in rows))):
             ax = axgrid[j,i]
             ax.set(yscale='log',xlim=(-1,100),ylim=(1e-7,.6))
@@ -101,13 +103,13 @@ def render(path,d):
             ax.set_title(rf'$L={L}$',loc='right',fontsize=9,pad=3)
             if i==0:
                 ax.set_title(labels[j],loc='left',fontsize=7.8,pad=3)
-            for lane,m in enumerate(METHODS[t]):
+            for lane,m in enumerate(methods[t]):
                 s = [r for r in rows if r['target']==t and r['method']==m and int(r['L'])==L]
                 x = np.array([100*float(r['abort_rate']) for r in s])
                 y = np.array([float(r['post_selected_ler']) for r in s])
                 lo = np.array([float(r['lo95'] or 'nan') for r in s])
                 hi = np.array([float(r['hi95'] or 'nan') for r in s])
-                _,color,ls,mk = STYLES[m]
+                _,color,ls,mk = styles[m]
                 ax.fill_between(x,np.where(lo>0,lo,np.nan),hi,lw=0,color=color,alpha=.1)
                 ax.plot(x,np.where(y>0,y,np.nan),color=color,ls=ls,marker=mk,markevery=17,
                         lw=1.05,ms=2.7,mfc='white',mew=.6)

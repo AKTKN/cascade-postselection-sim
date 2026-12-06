@@ -45,7 +45,7 @@ class Estimator:
                       OUT/f"{ {'joint':'updated','joint_initial':'joint'}.get(k,k)}_d{d}.pt")
                 self.neural[k]=load_checkpoint(path)[0]
 
-    def batch(self,vis,return_gap=False):
+    def batch(self,vis,return_gap=False,return_wall_features=False):
         x,h=self.match.online(vis)
         alt=self.alt.online(vis,h) if self.alt else None
         wall=self.wall.online(vis,h) if self.wall else None
@@ -69,6 +69,10 @@ class Estimator:
                 for k,model in self.neural.items():
                     out[k]=model(tok,torch.from_numpy(ctx))["risk_logit"].numpy()
         score = sum(self.parts[k]*out[k] for k in self.parts)
+        if return_wall_features:
+            if wall is None:
+                raise ValueError("wall features require a wall model")
+            return score,np.column_stack([inputs(self.d,self.L,x,alt,"wall"),wall])
         return (score,x[:,0]) if return_gap else score
 
     def __call__(self,packed):

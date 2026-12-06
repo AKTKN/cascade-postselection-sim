@@ -1,0 +1,56 @@
+{
+  "d": 11,
+  "rounds": 4,
+  "physical_p": 0.005,
+  "buffer": 0,
+  "require_registered_z": false,
+  "training_seeds": [
+    8504611,
+    8504631,
+    8504651
+  ],
+  "test_seed": 8504691,
+  "test_shots": 131072,
+  "test_failure_rate": 0.13162994384765625,
+  "test_failures": 17253,
+  "free_gap": {
+    "ler80": 0.043613016094162745,
+    "nAURC": 0.4629713935376285,
+    "errors80": 4573.15619639528
+  },
+  "features_base": 14,
+  "features_extended": 37,
+  "bootstrap_reps": 300,
+  "paired_intervals": [
+    {
+      "features": "gap",
+      "metric": "ler80",
+      "soft_minus_hard": 6.230672200523146e-05,
+      "low95": -0.0002137451178669103,
+      "high95": 0.00025374218680576454
+    },
+    {
+      "features": "gap",
+      "metric": "nAURC",
+      "soft_minus_hard": -0.0015627914047877667,
+      "low95": -0.002514833901586873,
+      "high95": -0.00047388876792907515
+    },
+    {
+      "features": "gap_strip",
+      "metric": "ler80",
+      "soft_minus_hard": -0.00014877319335933337,
+      "low95": -0.0003325724191590575,
+      "high95": 9.145192288943824e-05
+    },
+    {
+      "features": "gap_strip",
+      "metric": "nAURC",
+      "soft_minus_hard": -0.003508186785201095,
+      "low95": -0.0040701136751856255,
+      "high95": -0.00264927560831888
+    }
+  ],
+  "seconds": 164.75689756100473,
+  "max_rss_KiB": 454828
+}

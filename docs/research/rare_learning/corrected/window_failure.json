@@ -1,0 +1,10 @@
+{
+  "selected": "boosted_gap",
+  "validation": {
+    "class_gap": 0.560731851664863,
+    "boosted_gap": 0.51957090563817
+  },
+  "training_shots": 221184,
+  "selection_shots": 73728,
+  "assessment": "previously reported independent circuit shots, 200000 per geometry"
+}

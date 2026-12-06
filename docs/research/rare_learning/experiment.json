@@ -1,0 +1,462 @@
+{
+  "p": 0.005,
+  "memory_basis": "Z",
+  "buffer_rounds": 0,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "python": "3.12.16",
+  "source_base": "0741d3a",
+  "points": [
+    {
+      "d": 11,
+      "L": 4,
+      "visible": 420,
+      "hidden": 60,
+      "circuit_sha256": "f39df578c46dd2433849e5a320ee89546362e4c44ca878afce8d89877e2cc0d1",
+      "raw_dem_sha256": "2b5886d7b969020a4b48f0a4908c60820e914f9c444c3133c2b5ce4975f7020f",
+      "terminal_protocol": "ideal_terminal_z_diagnostic_v1",
+      "original_shots": [
+        {
+          "tranche": "train",
+          "shots": 220000,
+          "failures": 157,
+          "controls": 7000,
+          "seed": 120510000
+        },
+        {
+          "tranche": "augment",
+          "shots": 1200000,
+          "failures": 926,
+          "controls": 12000,
+          "seed": 120510008
+        },
+        {
+          "tranche": "select",
+          "shots": 100000,
+          "failures": 82,
+          "controls": 4000,
+          "seed": 120510002
+        },
+        {
+          "tranche": "cal",
+          "shots": 80000,
+          "failures": 64,
+          "controls": 5000,
+          "seed": 120510004
+        }
+      ],
+      "fresh": {
+        "shots": 1000000,
+        "seed": 81349000,
+        "failures": 751,
+        "retained_controls": 5997
+      }
+    },
+    {
+      "d": 11,
+      "L": 6,
+      "visible": 660,
+      "hidden": 60,
+      "circuit_sha256": "8ad06077df72864aba2011e6c6d394e7218bbcad017ebf641530ebdb3da6bfd3",
+      "raw_dem_sha256": "7e44946c0b8f2270aab4f111f327129fcb2d331de0f924fc751cb3fd2977cee9",
+      "terminal_protocol": "ideal_terminal_z_diagnostic_v1",
+      "original_shots": [
+        {
+          "tranche": "train",
+          "shots": 220000,
+          "failures": 398,
+          "controls": 7000,
+          "seed": 120510100
+        },
+        {
+          "tranche": "augment",
+          "shots": 900000,
+          "failures": 1508,
+          "controls": 12000,
+          "seed": 120510108
+        },
+        {
+          "tranche": "select",
+          "shots": 100000,
+          "failures": 186,
+          "controls": 4000,
+          "seed": 120510102
+        },
+        {
+          "tranche": "cal",
+          "shots": 80000,
+          "failures": 138,
+          "controls": 5000,
+          "seed": 120510104
+        }
+      ],
+      "fresh": {
+        "shots": 1000000,
+        "seed": 81349031,
+        "failures": 1700,
+        "retained_controls": 5988
+      }
+    },
+    {
+      "d": 11,
+      "L": 11,
+      "visible": 1260,
+      "hidden": 60,
+      "circuit_sha256": "fe0292f60049b8c49a6b0992ebf79f6c2f140c38a4e3f0e956b341f9162a1345",
+      "raw_dem_sha256": "6cafc13adf72e6c260e9a5c0e8417cd0b694f930f378abe382ccf91d02b41c79",
+      "terminal_protocol": "ideal_terminal_z_diagnostic_v1",
+      "original_shots": [
+        {
+          "tranche": "train",
+          "shots": 220000,
+          "failures": 931,
+          "controls": 7000,
+          "seed": 120510200
+        },
+        {
+          "tranche": "augment",
+          "shots": 450000,
+          "failures": 1886,
+          "controls": 12000,
+          "seed": 120510208
+        },
+        {
+          "tranche": "select",
+          "shots": 100000,
+          "failures": 437,
+          "controls": 4000,
+          "seed": 120510202
+        },
+        {
+          "tranche": "cal",
+          "shots": 80000,
+          "failures": 293,
+          "controls": 5000,
+          "seed": 120510204
+        }
+      ],
+      "fresh": {
+        "shots": 1000000,
+        "seed": 81349062,
+        "failures": 4213,
+        "retained_controls": 5976
+      }
+    },
+    {
+      "d": 13,
+      "L": 5,
+      "visible": 756,
+      "hidden": 84,
+      "circuit_sha256": "7fefc010a1820f7bfc30c16c324e95a5d331d5a1e43887b6688472c91e9fdf38",
+      "raw_dem_sha256": "7698e7b89f6cfdbeaf94e53a6f41bdbdb374c6fe3e08fe473287d6526d6303c8",
+      "terminal_protocol": "ideal_terminal_z_diagnostic_v1",
+      "original_shots": [
+        {
+          "tranche": "train",
+          "shots": 220000,
+          "failures": 112,
+          "controls": 7000,
+          "seed": 120510300
+        },
+        {
+          "tranche": "augment",
+          "shots": 2000000,
+          "failures": 1073,
+          "controls": 12000,
+          "seed": 120510308
+        },
+        {
+          "tranche": "select",
+          "shots": 100000,
+          "failures": 42,
+          "controls": 4000,
+          "seed": 120510302
+        },
+        {
+          "tranche": "cal",
+          "shots": 80000,
+          "failures": 34,
+          "controls": 5000,
+          "seed": 120510304
+        }
+      ],
+      "fresh": {
+        "shots": 1000000,
+        "seed": 81349093,
+        "failures": 569,
+        "retained_controls": 5999
+      }
+    },
+    {
+      "d": 13,
+      "L": 7,
+      "visible": 1092,
+      "hidden": 84,
+      "circuit_sha256": "bcb4e9988947c365bf5f7a36f805af2f67737648cd89197d0a27447dcb1541f5",
+      "raw_dem_sha256": "b71fad34a76b99eefa56471f43d0bcd88d7de1ad7b72707283ec8355f3ce40f1",
+      "terminal_protocol": "ideal_terminal_z_diagnostic_v1",
+      "original_shots": [
+        {
+          "tranche": "train",
+          "shots": 220000,
+          "failures": 237,
+          "controls": 7000,
+          "seed": 120510400
+        },
+        {
+          "tranche": "augment",
+          "shots": 1300000,
+          "failures": 1382,
+          "controls": 12000,
+          "seed": 120510408
+        },
+        {
+          "tranche": "select",
+          "shots": 100000,
+          "failures": 103,
+          "controls": 4000,
+          "seed": 120510402
+        },
+        {
+          "tranche": "cal",
+          "shots": 80000,
+          "failures": 79,
+          "controls": 5000,
+          "seed": 120510404
+        }
+      ],
+      "fresh": {
+        "shots": 1000000,
+        "seed": 81349124,
+        "failures": 1071,
+        "retained_controls": 5985
+      }
+    },
+    {
+      "d": 13,
+      "L": 13,
+      "visible": 2100,
+      "hidden": 84,
+      "circuit_sha256": "92c0f47e29e5a6adcdd2ceb74b9eaaf8c2fd6f3e9d0070e642446ba89561de9c",
+      "raw_dem_sha256": "26454c44c04af632ed19462ff46cdff3d7e15f1f612d71a5a63f6a6a5b3fc036",
+      "terminal_protocol": "ideal_terminal_z_diagnostic_v1",
+      "original_shots": [
+        {
+          "tranche": "train",
+          "shots": 220000,
+          "failures": 612,
+          "controls": 7000,
+          "seed": 120510500
+        },
+        {
+          "tranche": "augment",
+          "shots": 700000,
+          "failures": 1878,
+          "controls": 12000,
+          "seed": 120510508
+        },
+        {
+          "tranche": "select",
+          "shots": 100000,
+          "failures": 274,
+          "controls": 4000,
+          "seed": 120510502
+        },
+        {
+          "tranche": "cal",
+          "shots": 80000,
+          "failures": 214,
+          "controls": 5000,
+          "seed": 120510504
+        }
+      ],
+      "fresh": {
+        "shots": 1000000,
+        "seed": 81349155,
+        "failures": 2858,
+        "retained_controls": 5986
+      }
+    },
+    {
+      "d": 15,
+      "L": 5,
+      "visible": 1008,
+      "hidden": 112,
+      "circuit_sha256": "d9e32720be714125aa8507e022598793f2ac7b1d70c018e1aafc6d936985c287",
+      "raw_dem_sha256": "38a8dff7295bb2e1aaf8a2d452bc4fa2d45dffca687d083c6310564d51882652",
+      "terminal_protocol": "ideal_terminal_z_diagnostic_v1",
+      "original_shots": [
+        {
+          "tranche": "train",
+          "shots": 220000,
+          "failures": 55,
+          "controls": 7000,
+          "seed": 120510600
+        },
+        {
+          "tranche": "augment",
+          "shots": 3200000,
+          "failures": 759,
+          "controls": 12000,
+          "seed": 120510608
+        },
+        {
+          "tranche": "select",
+          "shots": 100000,
+          "failures": 28,
+          "controls": 4000,
+          "seed": 120510602
+        },
+        {
+          "tranche": "cal",
+          "shots": 80000,
+          "failures": 24,
+          "controls": 5000,
+          "seed": 120510604
+        }
+      ],
+      "fresh": {
+        "shots": 1000000,
+        "seed": 81349186,
+        "failures": 266,
+        "retained_controls": 5998
+      }
+    },
+    {
+      "d": 15,
+      "L": 8,
+      "visible": 1680,
+      "hidden": 112,
+      "circuit_sha256": "bf53793ce0f6d408719fa3977515b670f2f82d105d23b4ada90b12c2752eb124",
+      "raw_dem_sha256": "07afb55c0180ee17b839d92c3d98664ae66aea3b34294ff370daa01e1f4d5e10",
+      "terminal_protocol": "ideal_terminal_z_diagnostic_v1",
+      "original_shots": [
+        {
+          "tranche": "train",
+          "shots": 220000,
+          "failures": 150,
+          "controls": 7000,
+          "seed": 120510700
+        },
+        {
+          "tranche": "augment",
+          "shots": 1900000,
+          "failures": 1246,
+          "controls": 12000,
+          "seed": 120510708
+        },
+        {
+          "tranche": "select",
+          "shots": 100000,
+          "failures": 57,
+          "controls": 4000,
+          "seed": 120510702
+        },
+        {
+          "tranche": "cal",
+          "shots": 80000,
+          "failures": 39,
+          "controls": 5000,
+          "seed": 120510704
+        }
+      ],
+      "fresh": {
+        "shots": 1000000,
+        "seed": 81349217,
+        "failures": 705,
+        "retained_controls": 5994
+      }
+    },
+    {
+      "d": 15,
+      "L": 15,
+      "visible": 3248,
+      "hidden": 112,
+      "circuit_sha256": "b81b2d5f367eeb3d0747bc7a27d36b93c68fb34f3fa9665dea6bcd771d840872",
+      "raw_dem_sha256": "fb97e1bea54a2efd6647a148e5c4c4bcee312347e766a1f9055efbf9b0033c5f",
+      "terminal_protocol": "ideal_terminal_z_diagnostic_v1",
+      "original_shots": [
+        {
+          "tranche": "train",
+          "shots": 220000,
+          "failures": 352,
+          "controls": 7000,
+          "seed": 120510800
+        },
+        {
+          "tranche": "augment",
+          "shots": 900000,
+          "failures": 1607,
+          "controls": 12000,
+          "seed": 120510808
+        },
+        {
+          "tranche": "select",
+          "shots": 100000,
+          "failures": 178,
+          "controls": 4000,
+          "seed": 120510802
+        },
+        {
+          "tranche": "cal",
+          "shots": 80000,
+          "failures": 144,
+          "controls": 5000,
+          "seed": 120510804
+        }
+      ],
+      "fresh": {
+        "shots": 1000000,
+        "seed": 81349248,
+        "failures": 1809,
+        "retained_controls": 5989
+      }
+    }
+  ],
+  "packages": {
+    "stim": {
+      "version": "1.16.0",
+      "origin": "/home/quantum_teresheys/anaconda3/envs/cascade_postselection/lib/python3.12/site-packages/stim/__init__.py"
+    },
+    "pymatching": {
+      "version": "2.4.0",
+      "origin": "/home/quantum_teresheys/anaconda3/envs/cascade_postselection/lib/python3.12/site-packages/pymatching/__init__.py"
+    },
+    "catboost": {
+      "version": "1.2.10",
+      "origin": "/home/quantum_teresheys/anaconda3/envs/kagglle/lib/python3.12/site-packages/catboost/__init__.py"
+    },
+    "torch": {
+      "version": "2.11.0+cpu",
+      "origin": "/home/quantum_teresheys/anaconda3/envs/cascade_postselection/lib/python3.12/site-packages/torch/__init__.py"
+    },
+    "numpy": {
+      "version": "2.2.6",
+      "origin": "/home/quantum_teresheys/anaconda3/envs/cascade_postselection/lib/python3.12/site-packages/numpy/__init__.py"
+    },
+    "scipy": {
+      "version": "1.16.3",
+      "origin": "/home/quantum_teresheys/anaconda3/envs/cascade_postselection/lib/python3.12/site-packages/scipy/__init__.py"
+    },
+    "numba": {
+      "version": "0.68.1",
+      "origin": "/home/quantum_teresheys/workspace/cascade-postselection-sim/runs/open-window-reproduction/deps/numba/__init__.py"
+    },
+    "rsmf": {
+      "version": "unversioned",
+      "origin": "/home/quantum_teresheys/anaconda3/envs/cascade_postselection/lib/python3.12/site-packages/rsmf/__init__.py"
+    }
+  },
+  "related_sources": {
+    "cascade-decoder": "8d790fe7b57f76ab7aa691fa96aa41bced4de898",
+    "qec-benchmark-catalog": "21c784829d33a489a3ee350652865293ab7d5b14"
+  },
+  "original_acceptance_grid": [
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "bootstrap": 2000
+}

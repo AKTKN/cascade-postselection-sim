@@ -1,0 +1,58 @@
+{
+  "original_training_shots": 3420000,
+  "added_per_candidate": 540000,
+  "test_shots": 2000000,
+  "test_failures": 482,
+  "test_seed": 928212,
+  "methods": [
+    {
+      "mode": "archive",
+      "shots": 3420000,
+      "total_rows": 19814,
+      "failures": 814,
+      "risk80": 7.499999999997935e-06,
+      "failures80": 12.0,
+      "nAURC": 0.03663128205346792
+    },
+    {
+      "mode": "uniform",
+      "shots": 3960000,
+      "total_rows": 37838,
+      "failures": 960,
+      "risk80": 6.874999999998107e-06,
+      "failures80": 11.0,
+      "nAURC": 0.03704024013331472
+    },
+    {
+      "mode": "adaptive",
+      "shots": 3960000,
+      "total_rows": 43049,
+      "failures": 6211,
+      "risk80": 6.874999999998107e-06,
+      "failures80": 11.0,
+      "nAURC": 0.03873212748736777
+    }
+  ],
+  "test_only_paired_intervals_vs_uniform": {
+    "archive": [
+      [
+        -0.003399371960329321,
+        -1.1858461261560205e-20
+      ],
+      [
+        0.0033491838170802307,
+        2.531379668050185e-06
+      ]
+    ],
+    "adaptive": [
+      [
+        -0.0014780437180332865,
+        -2.371692252312041e-20
+      ],
+      [
+        0.0062660348954317185,
+        1.3125000000001045e-06
+      ]
+    ]
+  }
+}

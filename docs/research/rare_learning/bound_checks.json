@@ -1,0 +1,35 @@
+{
+  "projected_groups": 7199,
+  "alias_tables": 248,
+  "silent_terms": 111,
+  "checks": [
+    {
+      "seed": 9200000,
+      "outer": 256,
+      "paths": 2048,
+      "local_moves": 32000,
+      "moved": 174
+    },
+    {
+      "seed": 9310000,
+      "outer": 256,
+      "paths": 2048,
+      "local_moves": 32000,
+      "moved": 171
+    },
+    {
+      "seed": 9420000,
+      "outer": 256,
+      "paths": 2048,
+      "local_moves": 32000,
+      "moved": 164
+    },
+    {
+      "seed": 9530000,
+      "outer": 256,
+      "paths": 2048,
+      "local_moves": 32000,
+      "moved": 182
+    }
+  ]
+}

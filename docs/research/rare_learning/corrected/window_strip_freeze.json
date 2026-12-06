@@ -1,0 +1,16 @@
+{
+  "selected": "strip_soft",
+  "selection_nAURC": {
+    "previous_window_model": 0.5158245047293067,
+    "strip_hard": 0.4418607064050995,
+    "strip_soft": 0.4414368700248985
+  },
+  "new_training_shots": 294912,
+  "per_point_validation": 8192,
+  "per_point_independent_test": 24576,
+  "checkpoints": {
+    "strip_hard": "74b5b12578ef993196f9670bd4c0c24bde850e2ffddaa7c2968362ba78c7f9be",
+    "strip_soft": "7a2b548624f33678f05fea4f8c58573f51addd77d2b19621c83a83bcc62532e5",
+    "window_failure": "84524f3b7e7f04c1cee74e63386429ab58c99e83d4594a19ccb2401846a7552a"
+  }
+}

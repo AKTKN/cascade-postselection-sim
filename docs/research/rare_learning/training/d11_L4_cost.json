@@ -1,0 +1,37 @@
+{
+  "method": "uniform",
+  "test_shots": 2000000,
+  "test_seed": 918212,
+  "rows": [
+    {
+      "seed": 920388,
+      "shots": 1200000,
+      "failures": 936,
+      "generation_and_features_s": 55.83685727699776,
+      "nAURC": 0.06690809215666817,
+      "risk80": 3.625000000001181e-05,
+      "failures80": 58.0,
+      "rss_kib": 345260
+    },
+    {
+      "seed": 920488,
+      "shots": 1200000,
+      "failures": 909,
+      "generation_and_features_s": 45.73187297700497,
+      "nAURC": 0.06707263596161159,
+      "risk80": 3.8750000000012624e-05,
+      "failures80": 62.0,
+      "rss_kib": 345260
+    },
+    {
+      "seed": 920588,
+      "shots": 1200000,
+      "failures": 932,
+      "generation_and_features_s": 44.85570676501084,
+      "nAURC": 0.06506562218843091,
+      "risk80": 3.6875000000012016e-05,
+      "failures80": 59.0,
+      "rss_kib": 345260
+    }
+  ]
+}

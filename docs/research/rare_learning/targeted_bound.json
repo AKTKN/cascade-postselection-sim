@@ -1,0 +1,29 @@
+{
+  "outer_seeds": [
+    9200000,
+    9310000,
+    9420000,
+    9530000
+  ],
+  "outer_per_seed": 256,
+  "inner": 256,
+  "replicas": 256,
+  "confidence": 0.95,
+  "alpha": 0.8,
+  "clip": 1.8e-06,
+  "visible_lower": 3.396594011567246e-07,
+  "closed": {
+    "shots": 64000000,
+    "failures": 50354,
+    "accepted_failures": 1,
+    "gap_cut": 16.278255,
+    "tie": 0.36738461538558254,
+    "calibration_shots": 262144,
+    "coverage_n": 500000,
+    "coverage_count": 402293,
+    "coverage_lower": 0.8033258619705739,
+    "upper": 1.2462744987300606e-07
+  },
+  "coverage_valid": true,
+  "excludes_1p1": true
+}

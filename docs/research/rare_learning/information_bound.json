@@ -1,0 +1,61 @@
+{
+  "seeds": [
+    8319401,
+    8319402,
+    8319403
+  ],
+  "outer": 2304,
+  "inner": 256,
+  "replicas": 64,
+  "simultaneous_confidence": 0.99,
+  "rows": [
+    {
+      "alpha": 0.7,
+      "lower": 4.920528894149263e-08,
+      "upper": 2.7797225925371414e-07,
+      "closed_coverage_lower": 0.7113927296052703,
+      "threshold": 4.6415888336127725e-07,
+      "rules_out_ten_percent": false
+    },
+    {
+      "alpha": 0.75,
+      "lower": 8.247026819378403e-08,
+      "upper": 4.0887256416259747e-07,
+      "closed_coverage_lower": 0.7635058014783475,
+      "threshold": 1e-06,
+      "rules_out_ten_percent": false
+    },
+    {
+      "alpha": 0.8,
+      "lower": 1.398158764316726e-07,
+      "upper": 3.833180289024351e-07,
+      "closed_coverage_lower": 0.8130608210066128,
+      "threshold": 1e-06,
+      "rules_out_ten_percent": false
+    },
+    {
+      "alpha": 0.85,
+      "lower": 2.470587200199678e-07,
+      "upper": 7.513513990550958e-07,
+      "closed_coverage_lower": 0.861558873515179,
+      "threshold": 2.1544346900318822e-06,
+      "rules_out_ten_percent": false
+    },
+    {
+      "alpha": 0.9,
+      "lower": 4.705283088086688e-07,
+      "upper": 1.6168966471895121e-06,
+      "closed_coverage_lower": 0.9114893945235211,
+      "threshold": 1e-05,
+      "rules_out_ten_percent": false
+    },
+    {
+      "alpha": 0.95,
+      "lower": 1.2572095127972679e-06,
+      "upper": 4.724439230140487e-06,
+      "closed_coverage_lower": 0.9576585005359898,
+      "threshold": 2.1544346900318823e-05,
+      "rules_out_ten_percent": false
+    }
+  ]
+}

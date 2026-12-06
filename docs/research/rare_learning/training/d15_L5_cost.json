@@ -1,0 +1,45 @@
+{
+  "d": 15,
+  "L": 5,
+  "method": "uniform - pairs share a training tranche",
+  "test_shots": 2000000,
+  "test_seed": 928212,
+  "rows": [
+    {
+      "seeds": [
+        930311,
+        930411
+      ],
+      "shots": 360000,
+      "failures": 102,
+      "nAURC": 0.04126362199533987,
+      "risk80": 7.499999999997935e-06,
+      "failures80": 12.0,
+      "generation_and_features_s": 124.5516292579996
+    },
+    {
+      "seeds": [
+        930311,
+        930511
+      ],
+      "shots": 360000,
+      "failures": 93,
+      "nAURC": 0.05605661497326512,
+      "risk80": 1.1249999999996902e-05,
+      "failures80": 18.0,
+      "generation_and_features_s": 123.29852664200007
+    },
+    {
+      "seeds": [
+        930411,
+        930511
+      ],
+      "shots": 360000,
+      "failures": 97,
+      "nAURC": 0.05348623980419842,
+      "risk80": 8.74999999999759e-06,
+      "failures80": 14.0,
+      "generation_and_features_s": 136.82321640200098
+    }
+  ]
+}

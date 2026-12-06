@@ -1,0 +1,15 @@
+{
+  "comparison": "conditional chain minus IID from native startup; paired test bootstrap conditional on fits",
+  "metric_order": [
+    "nAURC",
+    "LER80"
+  ],
+  "lower95": [
+    -0.005728018967477395,
+    -8.204067831876519e-06
+  ],
+  "upper95": [
+    -0.0002788037519730444,
+    -1.3694633010819747e-06
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "method": "combined",
+  "physics": "all_joint_hard",
+  "registered": [
+    "baseline",
+    "all_joint_hard",
+    "negative_sampling",
+    "lambda_rank",
+    "combined"
+  ],
+  "selection": {
+    "baseline": 0.03778657466806498,
+    "all_hard": 0.036979464522252536,
+    "all_soft": 0.03919529621568679,
+    "all_tail": 0.04757475917970042,
+    "all_joint_hard": 0.03519075241084631,
+    "all_joint_soft": 0.03691639640467845,
+    "all_joint_tail": 0.043953084767181974,
+    "negative_sampling": 0.03659096549701347,
+    "lambda_rank": 0.03676940236967324,
+    "combined": 0.03516040835904896
+  },
+  "seed_base": 81349000,
+  "shots_per_point": 1000000,
+  "score": "mean normalized risk-coverage area at 70-95% acceptance",
+  "sha256": {
+    "expanded_multi.cbm": "ce3a05ec957bddca014f0051727397f80cc6e9c8ee146d25a31be3807e28aea9",
+    "expanded_wall.cbm": "bf86733bf05fce87fb58f54df64f3e33e7a530169b4040dc46c19655d00a6d77",
+    "freeze.json": "b1a9d97fa0d2565b152e60f71791128efacf34cdfbbb477a9a34a48f1ebc0ad8",
+    "transfer_d13.pt": "0331d65078eb8cef7b8fec0360db881905e4226592f26e0d7fa86f99b9879151",
+    "transfer_d15.pt": "cf1c928c8e53e9c7cf21e7bc5d01615085d80c3e59e01cfba56f3f94133c3c6b",
+    "model.pt": "7f37b7b5b1bdb80bbd0b7e209ae114fd55a99a5739c6c74354ec74ce273e8923",
+    "all_joint_hard.cbm": "776823434b76a7a903c67c3321e65f21d5016d9935c1e1182c9aa57452395e1a",
+    "scale_500_0.cbm": "ed9bca45ae679c89f18bdf46935695ed15ffe6cf349877b6e31285401537b01a",
+    "all_controls_ensemble.cbm": "e404e4af80ba4cd072570013143afaf23d6ee3f7e2cc8a360a62cf82fb5a7fdf",
+    "scale_500_0_rank_0.cbm": "fc1ea786f528fead1a63e9e357c99811e1d037a36e433d22a0295881cf11b802",
+    "scale_500_0_rank_1.cbm": "226d5f1fc0d1d77bfe77bc504c5deb76026b846fb4ebd63c187c5c7b02d8b455",
+    "scale_500_0_rank_2.cbm": "9408a190d446cd5745edf4be186481163ba00e2a991eae4520d90a52d9f7071d",
+    "scale_500_0_rank_3.cbm": "409f7752a7cf4567a671241fa674b44f36b7227c9951b5b5de932b2b44d1e33d",
+    "scale_500_0_rank_4.cbm": "a882399818daa77f67bce1210f00bc95e5e36065d7b3f294fa1c543640c4833e",
+    "scale_500_0_rank_5.cbm": "b6281716f7dd2ac5442a6995a983d7239baa354e955d9983f549da99f234fb1d",
+    "scale_500_0_rank_6.cbm": "a09780202b77766935feb0b1b8ad91f151f9bf9d41a14a307b473907ef6b378d",
+    "scale_500_0_rank_7.cbm": "d6fad037b824beabd5f71ed2b3c675cc1ab6403ffcf26dcf8fa7890be151566f"
+  }
+}

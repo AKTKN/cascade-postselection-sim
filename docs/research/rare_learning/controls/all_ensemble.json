@@ -1,0 +1,88 @@
+{
+  "model": "all_controls_ensemble.cbm",
+  "sha256": "e404e4af80ba4cd072570013143afaf23d6ee3f7e2cc8a360a62cf82fb5a7fdf",
+  "points": [
+    [
+      11,
+      4
+    ],
+    [
+      11,
+      6
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      13,
+      7
+    ],
+    [
+      13,
+      13
+    ],
+    [
+      15,
+      5
+    ],
+    [
+      15,
+      8
+    ],
+    [
+      15,
+      15
+    ]
+  ],
+  "fraction": 0.2,
+  "iterations": 440,
+  "blend": [
+    0.7,
+    0.3
+  ],
+  "tilt": 100.0,
+  "members": [
+    {
+      "seed": 84921,
+      "method": "uniform_offset",
+      "fraction": 0.2,
+      "seconds": 23.449426984996535,
+      "rows": 49469,
+      "failures": 15269,
+      "physical_shots": 14530000
+    },
+    {
+      "seed": 84922,
+      "method": "adaptive_offset",
+      "fraction": 0.2,
+      "seconds": 19.12180453199835,
+      "rows": 49469,
+      "failures": 15269,
+      "physical_shots": 14530000
+    },
+    {
+      "seed": 84923,
+      "method": "uniform_offset",
+      "fraction": 0.2,
+      "seconds": 17.484269859996857,
+      "rows": 49469,
+      "failures": 15269,
+      "physical_shots": 14530000
+    },
+    {
+      "seed": 84924,
+      "method": "adaptive_offset",
+      "fraction": 0.2,
+      "seconds": 17.579963148004026,
+      "rows": 49469,
+      "failures": 15269,
+      "physical_shots": 14530000
+    }
+  ],
+  "max_rss_kib": 438492
+}

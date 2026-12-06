@@ -1,0 +1,652 @@
+{
+  "detectors": [
+    1140,
+    1141,
+    1142,
+    1143,
+    1144,
+    1145,
+    1146,
+    1147,
+    1148,
+    1149,
+    1150,
+    1151,
+    1152,
+    1153,
+    1154,
+    1155
+  ],
+  "retained_sites": 90,
+  "nontrivial_terminal_sites": 921,
+  "terminal_sites_with_logical_response": 26,
+  "retained_sites_with_logical_response": 26,
+  "checked_nonidentity_branches": 213,
+  "number_of_states": 131072,
+  "ambiguous_nonempty_signatures": 6,
+  "ambiguous_unordered_site_pairs": 80,
+  "maximum_site_disjoint_ambiguous_pairs": 17,
+  "mass_sum_after_downward_rounding": 0.9999999999999407,
+  "mass_sum_after_upward_rounding": 1.0000000000000597,
+  "certified_minimum_conditional_risk": 0.00042772482772237587,
+  "curves": [
+    {
+      "coverage": 0.5,
+      "dual_threshold": 0.0004277248277224257,
+      "certified_LER_lower": 0.00042772482772237484
+    },
+    {
+      "coverage": 0.7,
+      "dual_threshold": 0.0014418366694856366,
+      "certified_LER_lower": 0.00044903142840298086
+    },
+    {
+      "coverage": 0.75,
+      "dual_threshold": 0.0020084592032826383,
+      "certified_LER_lower": 0.0005264561904557572
+    },
+    {
+      "coverage": 0.8,
+      "dual_threshold": 0.002739404743584164,
+      "certified_LER_lower": 0.0006224611918403721
+    },
+    {
+      "coverage": 0.85,
+      "dual_threshold": 0.011464165805996324,
+      "certified_LER_lower": 0.0008941065025011938
+    },
+    {
+      "coverage": 0.9,
+      "dual_threshold": 0.16689363796641277,
+      "certified_LER_lower": 0.004470830191349683
+    },
+    {
+      "coverage": 0.95,
+      "dual_threshold": 0.32471223293372475,
+      "certified_LER_lower": 0.018608783386295326
+    },
+    {
+      "coverage": 1.0,
+      "dual_threshold": 0.49999532717708906,
+      "certified_LER_lower": 0.034497618537540214
+    }
+  ],
+  "location_list": [
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        6
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        10
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        14
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        18
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        25
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        27
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        29
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        31
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        33
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        35
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        37
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        39
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        41
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        43
+      ]
+    },
+    {
+      "flat_instruction": 1494,
+      "qubits": [
+        45
+      ]
+    },
+    {
+      "flat_instruction": 1616,
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "flat_instruction": 1616,
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "flat_instruction": 1616,
+      "qubits": [
+        5
+      ]
+    },
+    {
+      "flat_instruction": 1616,
+      "qubits": [
+        7
+      ]
+    },
+    {
+      "flat_instruction": 1616,
+      "qubits": [
+        9
+      ]
+    },
+    {
+      "flat_instruction": 1616,
+      "qubits": [
+        11
+      ]
+    },
+    {
+      "flat_instruction": 1616,
+      "qubits": [
+        13
+      ]
+    },
+    {
+      "flat_instruction": 1616,
+      "qubits": [
+        15
+      ]
+    },
+    {
+      "flat_instruction": 1616,
+      "qubits": [
+        17
+      ]
+    },
+    {
+      "flat_instruction": 1616,
+      "qubits": [
+        19
+      ]
+    },
+    {
+      "flat_instruction": 1616,
+      "qubits": [
+        21
+      ]
+    },
+    {
+      "flat_instruction": 1618,
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "flat_instruction": 1618,
+      "qubits": [
+        6
+      ]
+    },
+    {
+      "flat_instruction": 1618,
+      "qubits": [
+        10
+      ]
+    },
+    {
+      "flat_instruction": 1618,
+      "qubits": [
+        14
+      ]
+    },
+    {
+      "flat_instruction": 1618,
+      "qubits": [
+        18
+      ]
+    },
+    {
+      "flat_instruction": 1618,
+      "qubits": [
+        27
+      ]
+    },
+    {
+      "flat_instruction": 1618,
+      "qubits": [
+        31
+      ]
+    },
+    {
+      "flat_instruction": 1618,
+      "qubits": [
+        35
+      ]
+    },
+    {
+      "flat_instruction": 1618,
+      "qubits": [
+        39
+      ]
+    },
+    {
+      "flat_instruction": 1618,
+      "qubits": [
+        43
+      ]
+    },
+    {
+      "flat_instruction": 1621,
+      "qubits": [
+        2,
+        3
+      ]
+    },
+    {
+      "flat_instruction": 1621,
+      "qubits": [
+        6,
+        7
+      ]
+    },
+    {
+      "flat_instruction": 1621,
+      "qubits": [
+        10,
+        11
+      ]
+    },
+    {
+      "flat_instruction": 1621,
+      "qubits": [
+        14,
+        15
+      ]
+    },
+    {
+      "flat_instruction": 1621,
+      "qubits": [
+        18,
+        19
+      ]
+    },
+    {
+      "flat_instruction": 1637,
+      "qubits": [
+        2,
+        1
+      ]
+    },
+    {
+      "flat_instruction": 1641,
+      "qubits": [
+        6,
+        5
+      ]
+    },
+    {
+      "flat_instruction": 1645,
+      "qubits": [
+        10,
+        9
+      ]
+    },
+    {
+      "flat_instruction": 1649,
+      "qubits": [
+        14,
+        13
+      ]
+    },
+    {
+      "flat_instruction": 1653,
+      "qubits": [
+        18,
+        17
+      ]
+    },
+    {
+      "flat_instruction": 1671,
+      "qubits": [
+        27,
+        5
+      ]
+    },
+    {
+      "flat_instruction": 1673,
+      "qubits": [
+        31,
+        9
+      ]
+    },
+    {
+      "flat_instruction": 1675,
+      "qubits": [
+        35,
+        13
+      ]
+    },
+    {
+      "flat_instruction": 1677,
+      "qubits": [
+        39,
+        17
+      ]
+    },
+    {
+      "flat_instruction": 1679,
+      "qubits": [
+        43,
+        21
+      ]
+    },
+    {
+      "flat_instruction": 1682,
+      "qubits": [
+        44,
+        45
+      ]
+    },
+    {
+      "flat_instruction": 1685,
+      "qubits": [
+        27,
+        3
+      ]
+    },
+    {
+      "flat_instruction": 1685,
+      "qubits": [
+        31,
+        7
+      ]
+    },
+    {
+      "flat_instruction": 1685,
+      "qubits": [
+        35,
+        11
+      ]
+    },
+    {
+      "flat_instruction": 1685,
+      "qubits": [
+        39,
+        15
+      ]
+    },
+    {
+      "flat_instruction": 1685,
+      "qubits": [
+        43,
+        19
+      ]
+    },
+    {
+      "flat_instruction": 1686,
+      "qubits": [
+        1,
+        25
+      ]
+    },
+    {
+      "flat_instruction": 1686,
+      "qubits": [
+        5,
+        29
+      ]
+    },
+    {
+      "flat_instruction": 1686,
+      "qubits": [
+        9,
+        33
+      ]
+    },
+    {
+      "flat_instruction": 1686,
+      "qubits": [
+        13,
+        37
+      ]
+    },
+    {
+      "flat_instruction": 1686,
+      "qubits": [
+        17,
+        41
+      ]
+    },
+    {
+      "flat_instruction": 1686,
+      "qubits": [
+        21,
+        45
+      ]
+    },
+    {
+      "flat_instruction": 1689,
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "flat_instruction": 1689,
+      "qubits": [
+        6
+      ]
+    },
+    {
+      "flat_instruction": 1689,
+      "qubits": [
+        10
+      ]
+    },
+    {
+      "flat_instruction": 1689,
+      "qubits": [
+        14
+      ]
+    },
+    {
+      "flat_instruction": 1689,
+      "qubits": [
+        18
+      ]
+    },
+    {
+      "flat_instruction": 1689,
+      "qubits": [
+        27
+      ]
+    },
+    {
+      "flat_instruction": 1689,
+      "qubits": [
+        31
+      ]
+    },
+    {
+      "flat_instruction": 1689,
+      "qubits": [
+        35
+      ]
+    },
+    {
+      "flat_instruction": 1689,
+      "qubits": [
+        39
+      ]
+    },
+    {
+      "flat_instruction": 1689,
+      "qubits": [
+        43
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        6
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        10
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        14
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        18
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        25
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        27
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        29
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        31
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        33
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        35
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        37
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        39
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        41
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        43
+      ]
+    },
+    {
+      "flat_instruction": 1691,
+      "qubits": [
+        45
+      ]
+    }
+  ],
+  "d": 11,
+  "L": 11,
+  "physical_p": 0.005,
+  "buffer": 0,
+  "require_registered_z": false,
+  "stim": "1.16.0",
+  "numpy": "2.2.6",
+  "circuit_sha256": "111b18691488b8e755e7d969ef67f9a8605c223456690a92800ea34af3c65a8e",
+  "max_rss_KiB": 110708
+}

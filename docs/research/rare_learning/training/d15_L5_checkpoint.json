@@ -1,0 +1,10 @@
+{
+  "feature_width": 78,
+  "verification_rows": 37,
+  "maximum_absolute_error": 0.0,
+  "checkpoints": {
+    "runs/surface-rare-training/d15_L5_adaptive_930372_180000.cbm": "6b0bd18e9e61e69b16e9307b6fefa1dd9bd7d136b746f997352ddc33cb53a7f4",
+    "runs/surface-rare-training/d15_L5_adaptive_930472_180000.cbm": "abeabb1dc2da37e6033f05f40c035c44e841360a1047d9981a4d53ef346a40e3",
+    "runs/surface-rare-training/d15_L5_adaptive_930572_180000.cbm": "467b3b8be46368b42f3a6f6a5186dd765e7c46583894710183f3a1d2998c0a73"
+  }
+}

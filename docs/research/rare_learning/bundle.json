@@ -1,0 +1,8 @@
+{
+  "file": "runs/surface-hidden-mixture/surface_window_estimators.zip",
+  "sha256": "94022d97f38b29f24b0c9a4529d1380d163c4d77b6db43d70406e554f2b6aa58",
+  "members": 67,
+  "bytes": 3322096,
+  "published_sha256": "13c72ab06ee3d863ae223a9b0e8deee3fbcf6a0f73fd65864c631ddf8d62412d",
+  "includes": "original estimator, corrected window model and nine prepared points"
+}

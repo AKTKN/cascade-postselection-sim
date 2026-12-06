@@ -1,0 +1,45 @@
+{
+  "d": 13,
+  "L": 7,
+  "seed": 86980006,
+  "shots": 200000,
+  "simultaneous_confidence": 0.99,
+  "rows": [
+    {
+      "score": "signed",
+      "failure_of": "open",
+      "threshold": 10.280137595610256,
+      "shots": 200000,
+      "all_failures": 30999,
+      "accepted": 161691,
+      "accepted_failures": 0,
+      "fixed_rule_ler": 0.0,
+      "coverage_lower": 0.8058603654222173,
+      "top80_ler_upper": 3.9980170965839223e-05
+    },
+    {
+      "score": "absolute",
+      "failure_of": "closed",
+      "threshold": 15.66580170201857,
+      "shots": 200000,
+      "all_failures": 186,
+      "accepted": 160691,
+      "accepted_failures": 0,
+      "fixed_rule_ler": 0.0,
+      "coverage_lower": 0.800835128676402,
+      "top80_ler_upper": 3.9980170965839223e-05
+    },
+    {
+      "score": "absolute",
+      "failure_of": "open",
+      "threshold": 15.66580170201857,
+      "shots": 200000,
+      "all_failures": 30999,
+      "accepted": 160691,
+      "accepted_failures": 23270,
+      "fixed_rule_ler": 0.14481209277433085,
+      "coverage_lower": 0.800835128676402,
+      "top80_ler_upper": 0.14808581809780974
+    }
+  ]
+}

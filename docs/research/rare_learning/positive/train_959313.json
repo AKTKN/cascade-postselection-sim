@@ -1,0 +1,83 @@
+{
+  "seed": 959313,
+  "n_initialized": 180000,
+  "initial_failures": 136,
+  "initial_controls": 6067,
+  "initialization_s": 25.768676516003325,
+  "initial_flags_and_label_s": 11.36183307399915,
+  "circuit_sha256": "f39df578c46dd2433849e5a320ee89546362e4c44ca878afce8d89877e2cc0d1",
+  "dem_sha256": "2b5886d7b969020a4b48f0a4908c60820e914f9c444c3133c2b5ce4975f7020f",
+  "initial_fit_s": 1.809532848012168,
+  "duplicate_fit_s": 1.9237421989964787,
+  "chain_fit_s": 1.726873154999339,
+  "chain": {
+    "chains": 136,
+    "states_per_chain": 9,
+    "proposals": 13056,
+    "fraction_accepted": 0.4212622549019608,
+    "fraction_changed": 0.4146752450980392,
+    "unique_visible": 1211,
+    "elapsed_s": 4.346243305000826,
+    "simulation_s": 1.6413745030004065,
+    "ess": {
+      "virtual_gap": {
+        "ess": 213.99098205566406,
+        "initial_mean": 8.15019702911377,
+        "all_mean": 8.465938568115234,
+        "nominal": 1224
+      },
+      "root_cost": {
+        "ess": 244.61605834960938,
+        "initial_mean": 113.745361328125,
+        "all_mean": 114.6785888671875,
+        "nominal": 1224
+      },
+      "gap_ge_20": {
+        "ess": 252.90185110215063,
+        "initial_mean": 0.04411764705882353,
+        "all_mean": 0.05310457516339869,
+        "nominal": 1224
+      }
+    }
+  },
+  "chain_budget_s": 6.073116460000165,
+  "iid": [
+    {
+      "n": 32000,
+      "failures": 29,
+      "generation_features_s": 0.7031709339935333,
+      "fit_s": 1.7255181250075111,
+      "within_budget": true
+    },
+    {
+      "n": 80000,
+      "failures": 55,
+      "generation_features_s": 1.9308930699917255,
+      "fit_s": 1.6074261479952838,
+      "within_budget": true
+    },
+    {
+      "n": 160000,
+      "failures": 126,
+      "generation_features_s": 3.6139605789940106,
+      "fit_s": 1.7377807140001096,
+      "within_budget": true
+    },
+    {
+      "n": 320000,
+      "failures": 250,
+      "generation_features_s": 7.319639179986552,
+      "fit_s": 1.7431482800020603,
+      "within_budget": false
+    },
+    {
+      "n": 720000,
+      "failures": 550,
+      "generation_features_s": 16.42848667499493,
+      "fit_s": 1.5587755739979912,
+      "within_budget": false
+    }
+  ],
+  "iid_selected": 160000,
+  "max_rss_kib": 362536
+}

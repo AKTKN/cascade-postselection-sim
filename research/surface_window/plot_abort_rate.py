@@ -16,7 +16,7 @@ STYLES = {
 COHORTS = {"audit": "Independent evaluation", "archive": "Archived evaluation with Caliper"}
 
 
-def draw_panel(fig, axes_box, curves, methods, shot_count, length, first_column):
+def draw_panel(fig, axes_box, curves, methods, shot_count, length, first_column, styles=STYLES):
     from matplotlib.ticker import FixedLocator, LogFormatterMathtext, NullLocator
     left, low, width, height = axes_box
     ax = fig.add_axes(axes_box)
@@ -47,12 +47,12 @@ def draw_panel(fig, axes_box, curves, methods, shot_count, length, first_column)
         y = np.array([float(r["post_selected_ler"]) for r in data])
         low_ci = np.array([float(r["ci95_lower"] or np.nan) for r in data])
         high_ci = np.array([float(r["ci95_upper"] or np.nan) for r in data])
-        _, color, dash, marker = STYLES[key]
+        _, color, dash, marker = styles[key]
         ax.fill_between(x, low_ci, high_ci, color=color, alpha=.13, linewidth=0, zorder=1)
         positive = np.where(y > 0, y, np.nan)
-        ax.plot(x, positive, color=color, linestyle=dash, lw=1.35 if key=="wall_multi" else 1.,
+        ax.plot(x, positive, color=color, linestyle=dash, lw=1.35 if key in ("wall_multi", "proposed") else 1.,
                 marker=marker, markevery=20, markersize=3.1, markeredgewidth=.65,
-                markerfacecolor="white", zorder=4 if key=="wall_multi" else 3)
+                markerfacecolor="white", zorder=4 if key in ("wall_multi", "proposed") else 3)
         zeros = x[y == 0]
         if len(zeros):
             assert not np.any(y[x >= zeros[0]] > 0)
@@ -63,14 +63,17 @@ def draw_panel(fig, axes_box, curves, methods, shot_count, length, first_column)
                       markeredgewidth=.65, markerfacecolor="white")
 
 
-def render(directory, rows, distance, lengths):
+def render(directory, rows, distance, lengths, *, proposed="wall_multi", label=None, independent="audit"):
     from matplotlib import pyplot as plt
     from matplotlib.lines import Line2D
     style = load_style()
     style["dpi"] = 360
     renderer = PublicationRenderer(directory, style)
-    cohorts = ["audit", "archive"] if distance == 11 else ["audit"]
-    methods = [k for k in STYLES if k != "caliper" or distance == 11]
+    cohorts = [independent, "archive"] if distance == 11 else [independent]
+    original, *style = STYLES["wall_multi"]
+    styles = {proposed: (label or original, *style),
+              **{k: v for k, v in STYLES.items() if k != "wall_multi"}}
+    methods = [k for k in styles if k != "caliper" or distance == 11]
     height = 6.14 if len(cohorts)==2 else 3.63
     fig = renderer.formatter.figure(wide=True, aspect_ratio=height/renderer.formatter.wide_columnwidth)
     top = lambda inches: 1 - inches/height
@@ -78,16 +81,16 @@ def render(directory, rows, distance, lengths):
         fig.text(.085, top(.10), rf"\textbf{{Surface-code post-selection}}\quad $d={distance}$",
                  va="top", fontsize=12.2)
         fig.text(.987, top(.13), r"$Z$ memory\quad $p=0.005$", ha="right", va="top", fontsize=9)
-        keys = [Line2D([], [], color=STYLES[k][1], linestyle=STYLES[k][2], marker=STYLES[k][3],
+        keys = [Line2D([], [], color=styles[k][1], linestyle=styles[k][2], marker=styles[k][3],
                        markerfacecolor="white", markeredgewidth=.65, markersize=3.5, lw=1.2,
-                       label=STYLES[k][0]) for k in methods]
+                       label=styles[k][0]) for k in methods]
         fig.legend(handles=keys, loc="upper left", bbox_to_anchor=(.085, top(.36)), borderaxespad=0,
                    fontsize=8, ncol=len(keys), handlelength=2.3, handletextpad=.45, columnspacing=1.55)
         left, right, gap = .085, .985, .038
         cell_width = (right-left-2*gap)/3
         for j, cohort in enumerate(cohorts):
             row_top = .71 + j*2.51
-            fig.text(left, top(row_top), r"\textbf{"+COHORTS[cohort]+"}", va="center", fontsize=9.3)
+            fig.text(left, top(row_top), r"\textbf{"+COHORTS.get(cohort, "Independent evaluation")+"}", va="center", fontsize=9.3)
             for i, length in enumerate(lengths):
                 selected = [r for r in rows if int(r["d"])==distance and int(r["L"])==length
                             and r["cohort"]==cohort]
@@ -96,7 +99,7 @@ def render(directory, rows, distance, lengths):
                 assert all(len(data)==100 for data in curves.values())
                 x0 = left+i*(cell_width+gap)
                 box = [x0, top(row_top+1.76), cell_width, 1.44/height]
-                draw_panel(fig, box, curves, list(curves), int(selected[0]["physical_shots"]), length, i==0)
+                draw_panel(fig, box, curves, list(curves), int(selected[0]["physical_shots"]), length, i==0, styles)
         fig.text(.009, top(.71+.92+(len(cohorts)-1)*1.255), "Post-selected LER", rotation=90,
                  fontsize=10, ha="left", va="center")
         fig.text((left+right)/2, .44/height, r"Abort rate (\%)", ha="center", va="center", fontsize=10)

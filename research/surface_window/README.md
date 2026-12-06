@@ -1,5 +1,7 @@
 # Local surface-window post-selection experiment
 
+The [rare-event learning study](../../docs/research/rare_learning/README.md) provides the newer frozen estimators, independent evaluation, zero-buffer information bounds and figures.
+
 The [zero-buffer endpoint audit and figures](../../docs/research/surface_buffer0/README.md) evaluate a corrected physical window. The campaign below retains its original terminal-noise model and full-decoder failure label.
 
 The study compares visible-syndrome risk estimators against the complementary gap obtained after an immediate ideal destructive Z readout. It uses a rotated surface Z memory with circuit noise parameter 0.005, distances 11, 13 and 15, and window lengths ceil(d/3), ceil(d/2) and d. All estimators predict failure of the same physical full-syndrome MWPM decoder.

@@ -2,6 +2,8 @@
 
 Each attempt executes exactly L noisy extraction rounds of the rotated surface-code Z memory at p = 0.005, followed immediately by an ideal transversal Z measurement. Visible detectors use only records available before that measurement. The physical observable O is its native logical Z parity. Both experiments simulate new physical circuits, retain the native observable for evaluation and use the same shots for all estimators at a point. The earlier campaign used a different terminal noise model and scored full-decoder failure.
 
+The [independent gap audit](../virtual_gap_audit/README.md) revisits the original shots, compares fixed hidden parities with fixed temporal-boundary edges, and checks the sliding-window control from Mishima et al.
+
 ## Which endpoint defines a window?
 
 The previous circuit removed only the data readout X_ERROR. The independent fault mechanisms in the original exact, undecomposed DEM which flip O and produce no visible syndrome give odd-parity probabilities of 1.93355%, 2.28569% and 2.63524% for d = 11, 13 and 15. The values are independent of L within each distance. A decoder given the ideal readout checks can see the effects of those faults.

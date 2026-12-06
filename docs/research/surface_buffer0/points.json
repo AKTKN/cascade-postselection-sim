@@ -1,0 +1,1118 @@
+{
+  "estimator_artifacts": {
+    "surface-competition-20261205/expanded_multi.cbm": "ce3a05ec957bddca014f0051727397f80cc6e9c8ee146d25a31be3807e28aea9",
+    "surface-competition-20261205/expanded_wall.cbm": "bf86733bf05fce87fb58f54df64f3e33e7a530169b4040dc46c19655d00a6d77",
+    "d11_joint32/model.pt": "7f37b7b5b1bdb80bbd0b7e209ae114fd55a99a5739c6c74354ec74ce273e8923",
+    "surface-competition-20261205/transfer_d13.pt": "0331d65078eb8cef7b8fec0360db881905e4226592f26e0d7fa86f99b9879151",
+    "surface-competition-20261205/transfer_d15.pt": "cf1c928c8e53e9c7cf21e7bc5d01615085d80c3e59e01cfba56f3f94133c3c6b"
+  },
+  "packages": {
+    "stim": "1.16.0",
+    "pymatching": "2.4.0",
+    "numpy": "2.2.6",
+    "torch": "2.11.0+cpu",
+    "rsmf": "0.2.1",
+    "matplotlib": "3.10.7",
+    "catboost": "1.2.10"
+  },
+  "source_revisions": {
+    "../cascade-decoder": "8d790fe7b57f76ab7aa691fa96aa41bced4de898",
+    "../qec-benchmark-catalog": "21c784829d33a489a3ee350652865293ab7d5b14"
+  },
+  "estimator": "wall_multi",
+  "freeze_sha256": "b1a9d97fa0d2565b152e60f71791128efacf34cdfbbb477a9a34a48f1ebc0ad8",
+  "baseline_model_hashes": {
+    "expanded_aggregates.cbm": "37f734c7836bb06077eb21f219f194b563ac5f95ea59ea391930310d7b51e823",
+    "expanded_bag0.cbm": "3a8efbca950fa39823cd38a12efa679fd83ab3d16d7d56a24f763caab9624eda",
+    "expanded_bag1.cbm": "ad889f6ce1d72aa6561d2526f7ca006b63aee5d1c2d27815ef934872bb5e207b",
+    "expanded_bag2.cbm": "71ae97ff1f2bdc84ab999fe30f4ad513e7cc698fc1c7b08816cfe1644c4b0aab",
+    "expanded_bag3.cbm": "79ea733622a115755fe745cca5f54ff7442993b5ea8ecfef9961c96a8d5e4eb2",
+    "expanded_boundary.cbm": "7ff68aeff7cd72104183a60aef27cc85947929a385600e5a3d384e2b5f54aeee",
+    "expanded_multi.cbm": "ce3a05ec957bddca014f0051727397f80cc6e9c8ee146d25a31be3807e28aea9",
+    "expanded_student.cbm": "5ec8411326ce933ea16878966a30aa9752a4d9910fa25912552e58950bbca3d0",
+    "expanded_wall.cbm": "bf86733bf05fce87fb58f54df64f3e33e7a530169b4040dc46c19655d00a6d77",
+    "expanded_wall_student.cbm": "65608b356669247be720258f5df9092c0eaf6017047ba1850367244cd97b9732",
+    "joint_d11.pt": "601f33c29e2ff5e8c18738ce404347bdea75798d260e0fbc9ba56e5c8d7baae7",
+    "joint_d13.pt": "26125b1b4addc5d91d9b5becadb88eb2d3fc11b10cf34a8d67bbfa2750a26376",
+    "joint_d15.pt": "333c35fdb4d709908807df67f136003be968314eabecbf6a931b05ec72712ccd",
+    "transfer_d11.pt": "b373144e458b3951e37a5e6cf3d3be2259984899450163d65a6722ef804a6f07",
+    "transfer_d13.pt": "0331d65078eb8cef7b8fec0360db881905e4226592f26e0d7fa86f99b9879151",
+    "transfer_d15.pt": "cf1c928c8e53e9c7cf21e7bc5d01615085d80c3e59e01cfba56f3f94133c3c6b",
+    "updated_d11.pt": "6393ce9751411df4f484375a0896b05b3455838024c4a0f45fd70c16cab8dcb8",
+    "updated_d13.pt": "406f633ac5a27e74f1b1c89d582ca192f14732d1d12ea1c160cdf0c838b2f18d",
+    "updated_d15.pt": "315964c6783297d2aaafc411175b41038e34f452a5d84b2878e7784c6e297dec"
+  },
+  "runs": [
+    {
+      "d": 11,
+      "L": 4,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "shots": 200000,
+      "seed": 29601200,
+      "control_seed": 29601201,
+      "counts": [
+        173425,
+        55,
+        26426,
+        94
+      ],
+      "retained": [
+        3000,
+        55,
+        2500,
+        94
+      ],
+      "branches": {
+        "unchanged": 4005,
+        "to_identity": 1545,
+        "projected": 2133
+      },
+      "old_faults": {
+        "silent_flip_signatures": 6,
+        "silent_flip_parity_probability": 0.019335509505035375,
+        "ambiguous_nonempty_signatures": 41
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 16
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "f39df578c46dd2433849e5a320ee89546362e4c44ca878afce8d89877e2cc0d1",
+      "circuit_sha256": "51647d60d66bc0e9a3d5c7961194d0eddfce52097b4dd85295af4ae17b0fd4b2",
+      "matching_dem_sha256": "e62be625afb8bd1c5ffded45e53876aa9ac9501ecba1c043a4cba2abd3295ded",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 5.440750709996792,
+      "maxrss_KiB": 105024,
+      "run_directory": "runs/surface-window-buffer0-20261206/d11_L4",
+      "score_stats": {
+        "seconds": 10.713061430986272,
+        "rows": 5649,
+        "maxrss_KiB": 548920
+      },
+      "shot_sha256": "6d13efc2233ddbe0a106debf0fafc222157b2a587a78d224fce03d1ab37a88ad",
+      "score_sha256": "f63780062000f38735f455f36c2c770f75121bf775074bcb4ff4058172554798"
+    },
+    {
+      "d": 11,
+      "L": 6,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "shots": 200000,
+      "seed": 29601300,
+      "control_seed": 29601301,
+      "counts": [
+        173022,
+        76,
+        26681,
+        221
+      ],
+      "retained": [
+        3000,
+        76,
+        2500,
+        221
+      ],
+      "branches": {
+        "unchanged": 4005,
+        "to_identity": 1545,
+        "projected": 2133
+      },
+      "old_faults": {
+        "silent_flip_signatures": 6,
+        "silent_flip_parity_probability": 0.019335509505035375,
+        "ambiguous_nonempty_signatures": 41
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 16
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "8ad06077df72864aba2011e6c6d394e7218bbcad017ebf641530ebdb3da6bfd3",
+      "circuit_sha256": "f2a7226f51dcf6fd6e9646b1dd613ae65b47d67caf71779b03166028e35fa81c",
+      "matching_dem_sha256": "9f6f13a62342d8852153e5ae2e5fcbf53656fd2594125ef802164f9b0d98435f",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 9.333768602009513,
+      "maxrss_KiB": 112892,
+      "run_directory": "runs/surface-window-buffer0-20261206/d11_L6",
+      "score_stats": {
+        "seconds": 16.065235147005296,
+        "rows": 5797,
+        "maxrss_KiB": 558836
+      },
+      "shot_sha256": "f7da46ef5e863834133929d8060e851327cc2661de18ca140586bab53d6c9a5a",
+      "score_sha256": "4e13556710d83d305f95ffbf762f30578fd5aff5c5d8ba6f16ae86035b67a12f"
+    },
+    {
+      "d": 11,
+      "L": 11,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "shots": 200000,
+      "seed": 29601400,
+      "control_seed": 29601401,
+      "counts": [
+        172751,
+        160,
+        26464,
+        625
+      ],
+      "retained": [
+        3000,
+        160,
+        2500,
+        625
+      ],
+      "branches": {
+        "unchanged": 4005,
+        "to_identity": 1545,
+        "projected": 2133
+      },
+      "old_faults": {
+        "silent_flip_signatures": 6,
+        "silent_flip_parity_probability": 0.019335509505035375,
+        "ambiguous_nonempty_signatures": 41
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 16
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "fe0292f60049b8c49a6b0992ebf79f6c2f140c38a4e3f0e956b341f9162a1345",
+      "circuit_sha256": "111b18691488b8e755e7d969ef67f9a8605c223456690a92800ea34af3c65a8e",
+      "matching_dem_sha256": "9f5079f23d727d044445487d036259269e40a79557da9013e168100295b6de5c",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 19.290596332997666,
+      "maxrss_KiB": 132360,
+      "run_directory": "runs/surface-window-buffer0-20261206/d11_L11",
+      "score_stats": {
+        "seconds": 31.1540360180079,
+        "rows": 6285,
+        "maxrss_KiB": 587740
+      },
+      "shot_sha256": "c2c5d55f09f0daafeaa7bcaad0d1b95850a94a8c8d129f6d167579345cb9ac03",
+      "score_sha256": "5ab9ce76705f2b2065ab9df39d0a1a506128c97c3145d15af67958ae5e7b1c07"
+    },
+    {
+      "d": 13,
+      "L": 5,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "shots": 200000,
+      "seed": 29601500,
+      "control_seed": 29601501,
+      "counts": [
+        168873,
+        35,
+        31027,
+        65
+      ],
+      "retained": [
+        3000,
+        35,
+        2500,
+        65
+      ],
+      "branches": {
+        "unchanged": 5743,
+        "to_identity": 2165,
+        "projected": 2967
+      },
+      "old_faults": {
+        "silent_flip_signatures": 7,
+        "silent_flip_parity_probability": 0.022856853637366503,
+        "ambiguous_nonempty_signatures": 49
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 19
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "7fefc010a1820f7bfc30c16c324e95a5d331d5a1e43887b6688472c91e9fdf38",
+      "circuit_sha256": "e211028b263bee6933d9382ea6577269088cd85d4ee41a4c07a1f795ecb151a3",
+      "matching_dem_sha256": "98a3046d7762d298c8ed86516700b6f0e05d986ef53c22695d84a5c418410d5d",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 10.745643757996731,
+      "maxrss_KiB": 117660,
+      "run_directory": "runs/surface-window-buffer0-20261206/d13_L5",
+      "score_stats": {
+        "seconds": 19.766926491996855,
+        "rows": 5600,
+        "maxrss_KiB": 569016
+      },
+      "shot_sha256": "f28e948da30773c7bc04400f0154842c2305aa0cb7eb8d146fea083b1179dce2",
+      "score_sha256": "c71b7d7d362d60bc44024db617a6c0d28a09f8260bfce2ba62158a1169c9907c"
+    },
+    {
+      "d": 13,
+      "L": 7,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "shots": 200000,
+      "seed": 29601600,
+      "control_seed": 29601601,
+      "counts": [
+        168401,
+        71,
+        31406,
+        122
+      ],
+      "retained": [
+        3000,
+        71,
+        2500,
+        122
+      ],
+      "branches": {
+        "unchanged": 5743,
+        "to_identity": 2165,
+        "projected": 2967
+      },
+      "old_faults": {
+        "silent_flip_signatures": 7,
+        "silent_flip_parity_probability": 0.022856853637366503,
+        "ambiguous_nonempty_signatures": 49
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 19
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "bcb4e9988947c365bf5f7a36f805af2f67737648cd89197d0a27447dcb1541f5",
+      "circuit_sha256": "b0b407f7bdb4f8da4748525b515b40ed3fcb7d431dafc78f0bca37e3aba257e8",
+      "matching_dem_sha256": "46582a90e2bb5ab0cd4161440400c835112bd463b23b6f1ff1f614c247d0f710",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 16.401680465991376,
+      "maxrss_KiB": 128628,
+      "run_directory": "runs/surface-window-buffer0-20261206/d13_L7",
+      "score_stats": {
+        "seconds": 28.916553703995305,
+        "rows": 5693,
+        "maxrss_KiB": 588452
+      },
+      "shot_sha256": "77c5fad325537388f5dfe2c32ce33c1dd623c7c24f1ed8fb7f5c5bb9c973c2d3",
+      "score_sha256": "0fcbe6ad6045e24f32d3ce7cf2d30d2381d62f27ac308c8f66d3861bfc767cfc"
+    },
+    {
+      "d": 13,
+      "L": 13,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "shots": 200000,
+      "seed": 29601700,
+      "control_seed": 29601701,
+      "counts": [
+        168790,
+        100,
+        30668,
+        442
+      ],
+      "retained": [
+        3000,
+        100,
+        2500,
+        442
+      ],
+      "branches": {
+        "unchanged": 5743,
+        "to_identity": 2165,
+        "projected": 2967
+      },
+      "old_faults": {
+        "silent_flip_signatures": 7,
+        "silent_flip_parity_probability": 0.022856853637366503,
+        "ambiguous_nonempty_signatures": 49
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 19
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "92c0f47e29e5a6adcdd2ceb74b9eaaf8c2fd6f3e9d0070e642446ba89561de9c",
+      "circuit_sha256": "1d24c05e1dabfa1ac580951c6bf2e79488857174ce30612cb18a8f912bd77e63",
+      "matching_dem_sha256": "21793bbc99c33a18ee96cca335bb02884d5415f4e20803cc5289a21e2263826a",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 34.12807696299569,
+      "maxrss_KiB": 163236,
+      "run_directory": "runs/surface-window-buffer0-20261206/d13_L13",
+      "score_stats": {
+        "seconds": 60.580666249006754,
+        "rows": 6042,
+        "maxrss_KiB": 639592
+      },
+      "shot_sha256": "436cd77caa083e6f37eb4a787c44f30658cdf08d3730106198b0be041a127243",
+      "score_sha256": "99a68937d6795cb72d7bce0b7196791fb3353fa8493f4afaaac1dc3441318711"
+    },
+    {
+      "d": 15,
+      "L": 5,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "shots": 200000,
+      "seed": 29601800,
+      "control_seed": 29601801,
+      "counts": [
+        164905,
+        23,
+        35047,
+        25
+      ],
+      "retained": [
+        3000,
+        23,
+        2500,
+        25
+      ],
+      "branches": {
+        "unchanged": 7793,
+        "to_identity": 2889,
+        "projected": 3937
+      },
+      "old_faults": {
+        "silent_flip_signatures": 8,
+        "silent_flip_parity_probability": 0.026352400431338963,
+        "ambiguous_nonempty_signatures": 57
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 22
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "d9e32720be714125aa8507e022598793f2ac7b1d70c018e1aafc6d936985c287",
+      "circuit_sha256": "05ef8d6a938da975a2e6f47c0b381e02a0a673cc6bf820944e7804b845096aec",
+      "matching_dem_sha256": "90f271e5549c5a5a8de51bc35071b971a1d815a72facd8d25f2ea5286ca8ae7a",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 14.584364826005185,
+      "maxrss_KiB": 126712,
+      "run_directory": "runs/surface-window-buffer0-20261206/d15_L5",
+      "score_stats": {
+        "seconds": 28.857363531002193,
+        "rows": 5548,
+        "maxrss_KiB": 583676
+      },
+      "shot_sha256": "a1b0cd744bf3ec3afad31453e73a14478ca6ecbdfc80024b15159870c7e74116",
+      "score_sha256": "b88352226328c57af36a1f2890551994f02ce4db6cf25426eaec2f20c49550c8"
+    },
+    {
+      "d": 15,
+      "L": 8,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "shots": 200000,
+      "seed": 29601900,
+      "control_seed": 29601901,
+      "counts": [
+        164689,
+        43,
+        35183,
+        85
+      ],
+      "retained": [
+        3000,
+        43,
+        2500,
+        85
+      ],
+      "branches": {
+        "unchanged": 7793,
+        "to_identity": 2889,
+        "projected": 3937
+      },
+      "old_faults": {
+        "silent_flip_signatures": 8,
+        "silent_flip_parity_probability": 0.026352400431338963,
+        "ambiguous_nonempty_signatures": 57
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 22
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "bf53793ce0f6d408719fa3977515b670f2f82d105d23b4ada90b12c2752eb124",
+      "circuit_sha256": "b8e885cb4abb5455892a2ccb46c719e58ff97d3e437502f4e091c4699df79f2f",
+      "matching_dem_sha256": "652b197aebfad01c1c8e6084697550d3ddb079c4215fc365a5f3817543b9772e",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 26.646504718999495,
+      "maxrss_KiB": 146928,
+      "run_directory": "runs/surface-window-buffer0-20261206/d15_L8",
+      "score_stats": {
+        "seconds": 50.197249315999215,
+        "rows": 5628,
+        "maxrss_KiB": 620200
+      },
+      "shot_sha256": "cacb4e21230daef2a009d16b810239f0bea58a50326c1fb92a83effd96a71cc4",
+      "score_sha256": "5aac12623b73e370d7dfc40b142a2fe48547d8397603f53099ecfabbb274356f"
+    },
+    {
+      "d": 15,
+      "L": 15,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "shots": 200000,
+      "seed": 29602000,
+      "control_seed": 29602001,
+      "counts": [
+        164069,
+        76,
+        35596,
+        259
+      ],
+      "retained": [
+        3000,
+        76,
+        2500,
+        259
+      ],
+      "branches": {
+        "unchanged": 7793,
+        "to_identity": 2889,
+        "projected": 3937
+      },
+      "old_faults": {
+        "silent_flip_signatures": 8,
+        "silent_flip_parity_probability": 0.026352400431338963,
+        "ambiguous_nonempty_signatures": 57
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 22
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "b81b2d5f367eeb3d0747bc7a27d36b93c68fb34f3fa9665dea6bcd771d840872",
+      "circuit_sha256": "afe119dc35b386b8b0692eea19b2afa3c6a2cd2a16006f559e73f42608fc0025",
+      "matching_dem_sha256": "18adcb9f41a019da17e903654fee42159dd62d1607cc7c138ce568edfeca21ed",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 56.284520724992035,
+      "maxrss_KiB": 201768,
+      "run_directory": "runs/surface-window-buffer0-20261206/d15_L15",
+      "score_stats": {
+        "seconds": 116.24015775800217,
+        "rows": 5835,
+        "maxrss_KiB": 704544
+      },
+      "shot_sha256": "664a65615f3bb5f70decbbf9abb35ee41e3f45ade9dda17e9cacabb7afa56fc7",
+      "score_sha256": "2db6280af7e264ba7ce3b7e0220b999e5e04b767859ceaf9a9d0ea0cc67014c4"
+    },
+    {
+      "d": 11,
+      "L": 4,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "require_registered_z": true,
+      "shots": 200000,
+      "seed": 29601217,
+      "control_seed": 29601218,
+      "counts": [
+        199882,
+        0,
+        0,
+        118
+      ],
+      "retained": [
+        3000,
+        0,
+        0,
+        118
+      ],
+      "branches": {
+        "unchanged": 2477,
+        "unregistered_z_removed": 2640,
+        "to_identity": 4185,
+        "projected": 1021
+      },
+      "old_faults": {
+        "silent_flip_signatures": 6,
+        "silent_flip_parity_probability": 0.019335509505035375,
+        "ambiguous_nonempty_signatures": 41
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 0,
+        "hidden_fault_signatures": 0,
+        "graphlike_distance": 11
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "f39df578c46dd2433849e5a320ee89546362e4c44ca878afce8d89877e2cc0d1",
+      "circuit_sha256": "9d9e04dc19d8bbaca15a4c157a22c5a25cc5fa34315f23dd78cdae1cb31500e8",
+      "matching_dem_sha256": "e155646345d285126db7c4c995d260653e8d0b3d51676a25650c9ee646aef483",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 5.028421356008039,
+      "maxrss_KiB": 103548,
+      "max_absolute_gap_difference": 1.8607776866019776e-06,
+      "run_directory": "runs/surface-window-buffer0-20261206/registered_z/d11_L4",
+      "score_stats": {
+        "seconds": 5.8829898969997885,
+        "rows": 3118,
+        "maxrss_KiB": 545368
+      },
+      "shot_sha256": "dba6da54362577732c1495901d3a1fac14673eecc42f9044fc4b767ada772008",
+      "score_sha256": "9a144be95d88e1090f48fed9a946c0e260a606e85c1fc012d54b335731c0328f"
+    },
+    {
+      "d": 11,
+      "L": 6,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "require_registered_z": true,
+      "shots": 200000,
+      "seed": 29601317,
+      "control_seed": 29601318,
+      "counts": [
+        199720,
+        0,
+        0,
+        280
+      ],
+      "retained": [
+        3000,
+        0,
+        0,
+        280
+      ],
+      "branches": {
+        "unchanged": 2477,
+        "unregistered_z_removed": 2640,
+        "to_identity": 4185,
+        "projected": 1021
+      },
+      "old_faults": {
+        "silent_flip_signatures": 6,
+        "silent_flip_parity_probability": 0.019335509505035375,
+        "ambiguous_nonempty_signatures": 41
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 0,
+        "hidden_fault_signatures": 0,
+        "graphlike_distance": 11
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "8ad06077df72864aba2011e6c6d394e7218bbcad017ebf641530ebdb3da6bfd3",
+      "circuit_sha256": "f26f4e6b78618129e84f6252391fe53e6614b28b6ea512d28ea72a4f151a9547",
+      "matching_dem_sha256": "0ce0554b55181fad26e14267e6de7d799bfda34213130d98b5ab3a65358277b7",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 8.919318151994958,
+      "maxrss_KiB": 111652,
+      "max_absolute_gap_difference": 1.880857823266524e-06,
+      "run_directory": "runs/surface-window-buffer0-20261206/registered_z/d11_L6",
+      "score_stats": {
+        "seconds": 9.126419603009708,
+        "rows": 3280,
+        "maxrss_KiB": 557472
+      },
+      "shot_sha256": "5df67a8024ab4a450def6857d5e5cfd0084b9d295822b170e005418e7d460c9a",
+      "score_sha256": "6c7a0a95358ee1280fd05ad89e4d5bf9e55761b28746c020953da4df764cc958"
+    },
+    {
+      "d": 11,
+      "L": 11,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "require_registered_z": true,
+      "shots": 200000,
+      "seed": 29601417,
+      "control_seed": 29601418,
+      "counts": [
+        199179,
+        0,
+        0,
+        821
+      ],
+      "retained": [
+        3000,
+        0,
+        0,
+        821
+      ],
+      "branches": {
+        "unchanged": 2477,
+        "unregistered_z_removed": 2640,
+        "to_identity": 4185,
+        "projected": 1021
+      },
+      "old_faults": {
+        "silent_flip_signatures": 6,
+        "silent_flip_parity_probability": 0.019335509505035375,
+        "ambiguous_nonempty_signatures": 41
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 0,
+        "hidden_fault_signatures": 0,
+        "graphlike_distance": 11
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "fe0292f60049b8c49a6b0992ebf79f6c2f140c38a4e3f0e956b341f9162a1345",
+      "circuit_sha256": "8bbf77a97e2ef376d8ada7449aa4051e21eef3139f4f5bb29a112a8428dede07",
+      "matching_dem_sha256": "24db634e1b7f01420058ab32cb4bf34baf4a356d71bf49d114edad5f3b45266a",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 18.71555602698936,
+      "maxrss_KiB": 133096,
+      "max_absolute_gap_difference": 9.536034326629306e-07,
+      "run_directory": "runs/surface-window-buffer0-20261206/registered_z/d11_L11",
+      "score_stats": {
+        "seconds": 19.52135326800635,
+        "rows": 3821,
+        "maxrss_KiB": 587448
+      },
+      "shot_sha256": "cafd0e05e5a57ea5f75158544f1ffed699ec359890a66fd6a1a765b7d24dcbe9",
+      "score_sha256": "305001a9c56b66a5a5c0ca34f1a6de0db1e34d67ad5794fb79936974c9fecb48"
+    },
+    {
+      "d": 13,
+      "L": 5,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "require_registered_z": true,
+      "shots": 200000,
+      "seed": 29601517,
+      "control_seed": 29601518,
+      "counts": [
+        199905,
+        0,
+        0,
+        95
+      ],
+      "retained": [
+        3000,
+        0,
+        0,
+        95
+      ],
+      "branches": {
+        "unchanged": 3537,
+        "unregistered_z_removed": 3768,
+        "to_identity": 5933,
+        "projected": 1405
+      },
+      "old_faults": {
+        "silent_flip_signatures": 7,
+        "silent_flip_parity_probability": 0.022856853637366503,
+        "ambiguous_nonempty_signatures": 49
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 0,
+        "hidden_fault_signatures": 0,
+        "graphlike_distance": 13
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "7fefc010a1820f7bfc30c16c324e95a5d331d5a1e43887b6688472c91e9fdf38",
+      "circuit_sha256": "3a8d2d4b5cfbfb705746510651ef4a36e42e345d74d4965d9c3387e86c113cc0",
+      "matching_dem_sha256": "3b32974daaa8dff243f8fb00e85aadd40ee4431c25005b74ccedef78838757ae",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 9.886375100002624,
+      "maxrss_KiB": 116748,
+      "max_absolute_gap_difference": 1.9069876913135886e-06,
+      "run_directory": "runs/surface-window-buffer0-20261206/registered_z/d13_L5",
+      "score_stats": {
+        "seconds": 11.209389078008826,
+        "rows": 3095,
+        "maxrss_KiB": 566612
+      },
+      "shot_sha256": "cd59a7924d58ea390051c0a670e6b9d03f5d7ac419f86a9f63e204f8a6a379db",
+      "score_sha256": "f1b1a0738ebdc53ba5f0c3253dc67b7ec03acb3b2d47999403f5fbeb8d38b70c"
+    },
+    {
+      "d": 13,
+      "L": 7,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "require_registered_z": true,
+      "shots": 200000,
+      "seed": 29601617,
+      "control_seed": 29601618,
+      "counts": [
+        199839,
+        0,
+        0,
+        161
+      ],
+      "retained": [
+        3000,
+        0,
+        0,
+        161
+      ],
+      "branches": {
+        "unchanged": 3537,
+        "unregistered_z_removed": 3768,
+        "to_identity": 5933,
+        "projected": 1405
+      },
+      "old_faults": {
+        "silent_flip_signatures": 7,
+        "silent_flip_parity_probability": 0.022856853637366503,
+        "ambiguous_nonempty_signatures": 49
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 0,
+        "hidden_fault_signatures": 0,
+        "graphlike_distance": 13
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "bcb4e9988947c365bf5f7a36f805af2f67737648cd89197d0a27447dcb1541f5",
+      "circuit_sha256": "e2d99efc03bff9b80e7019070475983e04f292052022cfc75da8d8c831df780c",
+      "matching_dem_sha256": "dea93b9ae2dcc0a696cac12542ea39a20f4ffac0a56c23f9501528aeb18651f4",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 15.657361402991228,
+      "maxrss_KiB": 130292,
+      "max_absolute_gap_difference": 1.8866609252654598e-06,
+      "run_directory": "runs/surface-window-buffer0-20261206/registered_z/d13_L7",
+      "score_stats": {
+        "seconds": 16.542044105997775,
+        "rows": 3161,
+        "maxrss_KiB": 584372
+      },
+      "shot_sha256": "10a80b5d53ba7a2e7a9484ae2457a55c37aecea2481396ef086a2ce3911e1046",
+      "score_sha256": "dd8894564318885d69c5aa9b1d8ecd08935ef0b0ac78b8de124e59466f6d030e"
+    },
+    {
+      "d": 13,
+      "L": 13,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "require_registered_z": true,
+      "shots": 200000,
+      "seed": 29601717,
+      "control_seed": 29601718,
+      "counts": [
+        199491,
+        0,
+        0,
+        509
+      ],
+      "retained": [
+        3000,
+        0,
+        0,
+        509
+      ],
+      "branches": {
+        "unchanged": 3537,
+        "unregistered_z_removed": 3768,
+        "to_identity": 5933,
+        "projected": 1405
+      },
+      "old_faults": {
+        "silent_flip_signatures": 7,
+        "silent_flip_parity_probability": 0.022856853637366503,
+        "ambiguous_nonempty_signatures": 49
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 0,
+        "hidden_fault_signatures": 0,
+        "graphlike_distance": 13
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "92c0f47e29e5a6adcdd2ceb74b9eaaf8c2fd6f3e9d0070e642446ba89561de9c",
+      "circuit_sha256": "6a1ac17bf2186cbf2072eba5d9472a01b33258da2fc4090a5db92575b1f4a9e3",
+      "matching_dem_sha256": "a9fe733e0ae11ddb4c0a545e8e9d8b7fcebfac3424a2d4c4f9a05b5100439890",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 33.16392777400324,
+      "maxrss_KiB": 164120,
+      "max_absolute_gap_difference": 1.6083348555184784e-06,
+      "run_directory": "runs/surface-window-buffer0-20261206/registered_z/d13_L13",
+      "score_stats": {
+        "seconds": 38.30677075199492,
+        "rows": 3509,
+        "maxrss_KiB": 634148
+      },
+      "shot_sha256": "0e20993ee1285afb413429c1a65099584d34bfc1d263d1b12dda95e0daaa982f",
+      "score_sha256": "b900e28239a7eca7f3740854cf71d88d34a191c89f140f8f9472e0a7f911322a"
+    },
+    {
+      "d": 15,
+      "L": 5,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "require_registered_z": true,
+      "shots": 200000,
+      "seed": 29601817,
+      "control_seed": 29601818,
+      "counts": [
+        199965,
+        0,
+        0,
+        35
+      ],
+      "retained": [
+        3000,
+        0,
+        0,
+        35
+      ],
+      "branches": {
+        "unchanged": 4785,
+        "unregistered_z_removed": 5096,
+        "to_identity": 7985,
+        "projected": 1849
+      },
+      "old_faults": {
+        "silent_flip_signatures": 8,
+        "silent_flip_parity_probability": 0.026352400431338963,
+        "ambiguous_nonempty_signatures": 57
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 0,
+        "hidden_fault_signatures": 0,
+        "graphlike_distance": 15
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "d9e32720be714125aa8507e022598793f2ac7b1d70c018e1aafc6d936985c287",
+      "circuit_sha256": "5de54d0770b2ff250c244d88d9f5aa89cb9ed0aebd37ebd66121d0f4bb4c7e56",
+      "matching_dem_sha256": "5a033f91ef8e100736189f9994f947a3f75f6dd79eb03e6ca4511da7133d2648",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 13.467650820995914,
+      "maxrss_KiB": 124132,
+      "max_absolute_gap_difference": 1.9026438735636475e-06,
+      "run_directory": "runs/surface-window-buffer0-20261206/registered_z/d15_L5",
+      "score_stats": {
+        "seconds": 16.23284303500259,
+        "rows": 3035,
+        "maxrss_KiB": 582532
+      },
+      "shot_sha256": "dbf4785a745e22545ae4e216e58f1b06e8cc08511125ac0bf4dd0484d524574e",
+      "score_sha256": "05d647d2ded24aad46b27ebe72203c901b6dbd25bf333aaa28635463973d109a"
+    },
+    {
+      "d": 15,
+      "L": 8,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "require_registered_z": true,
+      "shots": 200000,
+      "seed": 29601917,
+      "control_seed": 29601918,
+      "counts": [
+        199896,
+        0,
+        0,
+        104
+      ],
+      "retained": [
+        3000,
+        0,
+        0,
+        104
+      ],
+      "branches": {
+        "unchanged": 4785,
+        "unregistered_z_removed": 5096,
+        "to_identity": 7985,
+        "projected": 1849
+      },
+      "old_faults": {
+        "silent_flip_signatures": 8,
+        "silent_flip_parity_probability": 0.026352400431338963,
+        "ambiguous_nonempty_signatures": 57
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 0,
+        "hidden_fault_signatures": 0,
+        "graphlike_distance": 15
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "bf53793ce0f6d408719fa3977515b670f2f82d105d23b4ada90b12c2752eb124",
+      "circuit_sha256": "36b217ab2bd0956717aae71528f85e3234d84a9f6d45fbd847ee1adef0002e36",
+      "matching_dem_sha256": "d6920272df83fd7f3a6732b6cf31a6110c5e057baa36a696e2638489fe938131",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 25.492775514008827,
+      "maxrss_KiB": 147436,
+      "max_absolute_gap_difference": 1.8982937604050676e-06,
+      "run_directory": "runs/surface-window-buffer0-20261206/registered_z/d15_L8",
+      "score_stats": {
+        "seconds": 29.763075908005703,
+        "rows": 3104,
+        "maxrss_KiB": 616860
+      },
+      "shot_sha256": "f5ec02b2cf46ee883feb68d5ed29379532c2073d4fd045bfd0fef713fa1c1ded",
+      "score_sha256": "1fa0c93dae9991ca27fb8c595aabba3dce25d4567aebfaa04d55cbb276438b23"
+    },
+    {
+      "d": 15,
+      "L": 15,
+      "p": 0.005,
+      "buffer_rounds": 0,
+      "require_registered_z": true,
+      "shots": 200000,
+      "seed": 29602017,
+      "control_seed": 29602018,
+      "counts": [
+        199686,
+        0,
+        0,
+        314
+      ],
+      "retained": [
+        3000,
+        0,
+        0,
+        314
+      ],
+      "branches": {
+        "unchanged": 4785,
+        "unregistered_z_removed": 5096,
+        "to_identity": 7985,
+        "projected": 1849
+      },
+      "old_faults": {
+        "silent_flip_signatures": 8,
+        "silent_flip_parity_probability": 0.026352400431338963,
+        "ambiguous_nonempty_signatures": 57
+      },
+      "new_faults": {
+        "silent_flip_signatures": 0,
+        "silent_flip_parity_probability": 0.0,
+        "ambiguous_nonempty_signatures": 0,
+        "hidden_fault_signatures": 0,
+        "graphlike_distance": 15
+      },
+      "physical_sampling": "exact Stim circuit",
+      "matching_dem_options": {
+        "decompose_errors": true,
+        "approximate_disjoint_errors": true
+      },
+      "source_circuit_sha256": "b81b2d5f367eeb3d0747bc7a27d36b93c68fb34f3fa9665dea6bcd771d840872",
+      "circuit_sha256": "9e479a6d62c703a46327795bde2c01797c609e57b7d2b3e4a6786a08b9e8ec17",
+      "matching_dem_sha256": "acd3a537548c4842930d5d11bc6db1039ffadd2cab3bcd5b9f207214e663dc33",
+      "stim": "1.16.0",
+      "pymatching": "2.4.0",
+      "batch_size": 512,
+      "seconds": 54.860634279000806,
+      "maxrss_KiB": 202920,
+      "max_absolute_gap_difference": 1.695550622571318e-06,
+      "run_directory": "runs/surface-window-buffer0-20261206/registered_z/d15_L15",
+      "score_stats": {
+        "seconds": 74.54177321199677,
+        "rows": 3314,
+        "maxrss_KiB": 698676
+      },
+      "shot_sha256": "a040cf7e06eaa0e4ade78ce1bb2271bbf34f8c67c1f04613b816de74c24f9d03",
+      "score_sha256": "6cc54f2772cfd65fdb9a369f739c04d98a3700cade4e26e47cf91548dc51cf2b"
+    }
+  ]
+}

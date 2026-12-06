@@ -1,0 +1,416 @@
+[
+  {
+    "d": 11,
+    "L": 4,
+    "visible_signature": [
+      305,
+      306
+    ],
+    "alternatives": [
+      {
+        "instruction": 657,
+        "tick": 24,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          3,
+          25
+        ],
+        "pauli": "Z3 X25",
+        "probability": 0.0006666666666666666,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          305,
+          306,
+          425
+        ],
+        "observable": 0
+      },
+      {
+        "instruction": 620,
+        "tick": 23,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          2,
+          3
+        ],
+        "pauli": "Y3",
+        "probability": 0.0003333333333333333,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          305,
+          306
+        ],
+        "observable": 1
+      }
+    ],
+    "visible_unconditional_LER_lower_bound": 0.00033177777777777773
+  },
+  {
+    "d": 11,
+    "L": 6,
+    "visible_signature": [
+      545,
+      546
+    ],
+    "alternatives": [
+      {
+        "instruction": 943,
+        "tick": 38,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          3,
+          25
+        ],
+        "pauli": "Z3 X25",
+        "probability": 0.0006666666666666666,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          545,
+          546,
+          665
+        ],
+        "observable": 0
+      },
+      {
+        "instruction": 906,
+        "tick": 37,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          2,
+          3
+        ],
+        "pauli": "Y3",
+        "probability": 0.0003333333333333333,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          545,
+          546
+        ],
+        "observable": 1
+      }
+    ],
+    "visible_unconditional_LER_lower_bound": 0.00033177777777777773
+  },
+  {
+    "d": 11,
+    "L": 11,
+    "visible_signature": [
+      1145,
+      1146
+    ],
+    "alternatives": [
+      {
+        "instruction": 1658,
+        "tick": 73,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          3,
+          25
+        ],
+        "pauli": "Z3 X25",
+        "probability": 0.0006666666666666666,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          1145,
+          1146,
+          1265
+        ],
+        "observable": 0
+      },
+      {
+        "instruction": 1621,
+        "tick": 72,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          2,
+          3
+        ],
+        "pauli": "Y3",
+        "probability": 0.0003333333333333333,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          1145,
+          1146
+        ],
+        "observable": 1
+      }
+    ],
+    "visible_unconditional_LER_lower_bound": 0.00033177777777777773
+  },
+  {
+    "d": 13,
+    "L": 5,
+    "visible_signature": [
+      594,
+      595
+    ],
+    "alternatives": [
+      {
+        "instruction": 1070,
+        "tick": 31,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          3,
+          29
+        ],
+        "pauli": "Z3 X29",
+        "probability": 0.0006666666666666666,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          594,
+          595,
+          762
+        ],
+        "observable": 0
+      },
+      {
+        "instruction": 1027,
+        "tick": 30,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          2,
+          3
+        ],
+        "pauli": "Y3",
+        "probability": 0.0003333333333333333,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          594,
+          595
+        ],
+        "observable": 1
+      }
+    ],
+    "visible_unconditional_LER_lower_bound": 0.00033177777777777773
+  },
+  {
+    "d": 13,
+    "L": 7,
+    "visible_signature": [
+      930,
+      931
+    ],
+    "alternatives": [
+      {
+        "instruction": 1452,
+        "tick": 45,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          3,
+          29
+        ],
+        "pauli": "Z3 X29",
+        "probability": 0.0006666666666666666,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          930,
+          931,
+          1098
+        ],
+        "observable": 0
+      },
+      {
+        "instruction": 1409,
+        "tick": 44,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          2,
+          3
+        ],
+        "pauli": "Y3",
+        "probability": 0.0003333333333333333,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          930,
+          931
+        ],
+        "observable": 1
+      }
+    ],
+    "visible_unconditional_LER_lower_bound": 0.00033177777777777773
+  },
+  {
+    "d": 13,
+    "L": 13,
+    "visible_signature": [
+      1938,
+      1939
+    ],
+    "alternatives": [
+      {
+        "instruction": 2598,
+        "tick": 87,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          3,
+          29
+        ],
+        "pauli": "Z3 X29",
+        "probability": 0.0006666666666666666,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          1938,
+          1939,
+          2106
+        ],
+        "observable": 0
+      },
+      {
+        "instruction": 2555,
+        "tick": 86,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          2,
+          3
+        ],
+        "pauli": "Y3",
+        "probability": 0.0003333333333333333,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          1938,
+          1939
+        ],
+        "observable": 1
+      }
+    ],
+    "visible_unconditional_LER_lower_bound": 0.00033177777777777773
+  },
+  {
+    "d": 15,
+    "L": 5,
+    "visible_signature": [
+      791,
+      792
+    ],
+    "alternatives": [
+      {
+        "instruction": 1384,
+        "tick": 31,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          3,
+          33
+        ],
+        "pauli": "Z3 X33",
+        "probability": 0.0006666666666666666,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          791,
+          792,
+          1015
+        ],
+        "observable": 0
+      },
+      {
+        "instruction": 1335,
+        "tick": 30,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          2,
+          3
+        ],
+        "pauli": "Y3",
+        "probability": 0.0003333333333333333,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          791,
+          792
+        ],
+        "observable": 1
+      }
+    ],
+    "visible_unconditional_LER_lower_bound": 0.00033177777777777773
+  },
+  {
+    "d": 15,
+    "L": 8,
+    "visible_signature": [
+      1463,
+      1464
+    ],
+    "alternatives": [
+      {
+        "instruction": 2125,
+        "tick": 52,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          3,
+          33
+        ],
+        "pauli": "Z3 X33",
+        "probability": 0.0006666666666666666,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          1463,
+          1464,
+          1687
+        ],
+        "observable": 0
+      },
+      {
+        "instruction": 2076,
+        "tick": 51,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          2,
+          3
+        ],
+        "pauli": "Y3",
+        "probability": 0.0003333333333333333,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          1463,
+          1464
+        ],
+        "observable": 1
+      }
+    ],
+    "visible_unconditional_LER_lower_bound": 0.00033177777777777773
+  },
+  {
+    "d": 15,
+    "L": 15,
+    "visible_signature": [
+      3031,
+      3032
+    ],
+    "alternatives": [
+      {
+        "instruction": 3854,
+        "tick": 101,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          3,
+          33
+        ],
+        "pauli": "Z3 X33",
+        "probability": 0.0006666666666666666,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          3031,
+          3032,
+          3255
+        ],
+        "observable": 0
+      },
+      {
+        "instruction": 3805,
+        "tick": 100,
+        "gate": "PAULI_CHANNEL_2",
+        "qubits": [
+          2,
+          3
+        ],
+        "pauli": "Y3",
+        "probability": 0.0003333333333333333,
+        "identity_probability": 0.9953333333333333,
+        "detectors": [
+          3031,
+          3032
+        ],
+        "observable": 1
+      }
+    ],
+    "visible_unconditional_LER_lower_bound": 0.00033177777777777773
+  }
+]
